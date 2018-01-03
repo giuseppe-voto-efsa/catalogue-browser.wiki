@@ -3,7 +3,7 @@
 
 ![](images/main.png)
 
-1. Main menu
+1. [Main menu](MainMenu)
 
 2. [Search panel](SearchPanel)
 

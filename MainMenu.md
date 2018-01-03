@@ -1,6 +1,17 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 # Main menu
 
+Summary of the contents:
+
+* [File](#File)
+  * [New local catalogue](#New-local-catalogue)
+  * [Open catalogue](#Open-catalogue)
+  * [Open DC config](#Open-DC-config)
+* [View](#View)
+* [Tools](#Tools)
+* [About](#About)
+* [DCF log in](#DCFLogin)
+
 ## File
 
 ### New local catalogue
