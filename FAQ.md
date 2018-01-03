@@ -1,7 +1,7 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 # Frequently asked questions
 
-### I cannot download catalogues, because the button is disabled. Why?
+### I cannot download catalogues because the button is disabled. Why?
 
 Make sure to be logged in to DCF (if so, the DCF login button in the main menu should appear as disabled)
 

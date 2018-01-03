@@ -1,5 +1,8 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 # Tree panel
+
+![](images/tree-panel.png)
+
 The EFSA catalogues browser displays the terms of a catalogue using a tree structure. The logic of this structure is simple and can be summarized in four points:
 
 * A parent term is an element which includes one or more indented terms under it;

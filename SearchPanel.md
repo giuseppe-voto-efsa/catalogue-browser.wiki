@@ -1,6 +1,8 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 # Seach panel
 
+![](images/search-panel.png)
+
 ## Search functionalities
 
 The tool provides a powerful and flexible search function to quickly find specific terms through a catalogue. The principle search function is accessible from the main page of the Catalogue Browser and it allows searching several fields related to the terms. A search can be executed in different ways, but the most common one consists in searching a term through its name or a part of it. Remember that terms can be searched through any names, codes and implicit attributes values (or a substring of them) related to them. The search can also be restricted to just some fields (e.g. code and name) by setting the options in the Search Options window.
