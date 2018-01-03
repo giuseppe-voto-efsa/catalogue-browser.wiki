@@ -1,0 +1,161 @@
+![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
+# Main menu
+
+## File
+
+### New local catalogue
+The EFSA catalogue browser allows you to create your own catalogue for personal uses. These catalogues are named _**local catalogues**_, and they can be created by clicking in the main menu _**File → New local catalogue**_. The following window will be opened asking to type the catalogue name needed for the new local catalogue:
+
+![](images/catalogues-new-local.png)
+
+Note that it is necessary to type at least three characters to create a valid catalogue name. It is also suggested to avoid spaces for simplicity (spaces will be replaced by underscores if they are inserted).
+
+Once the catalogue name is chosen, press the Ok button to create it. Now the new local catalogue will be available in the list of openable catalogues.
+
+At the beginning, a local catalogue is empty, that is, it has not any term and it has just the master hierarchy named with the local catalogue name which was typed before.
+
+### Open catalogue
+
+Opening a catalogue means to load its data into the tool user interface, in order to make it browseable using the tool functions. You can open a catalogue by clicking _**File → Open catalogue**_. This will open the following window:
+
+![](images/catalogues-open.png)
+
+Select which catalogue you want to open and press the "_**Open**_" button to confirm the choice. Here are present both official and local catalogues. Local catalogues are marked by a “_**Not applicable**_” version and a “_**Local catalogue**_” status.
+
+Once a catalogue is opened, its data will be loaded and the catalogue label will change showing the catalogue code and version, as shown in the following figure:
+
+![](images/catalogues-label.png)
+
+Note that a catalogue can be opened only if it was previously downloaded/imported.
+
+### Open DC config
+The tool allows visualizing a previously downloaded DCC. This means that all the tables and variables involved in each downloaded data collection can be checked.
+
+A DCC can be opened by clicking in the main menu _**File → Open DC config**_. This opens the following window , listing all the downloaded data collections: 
+
+![](images/dcc-open.png)
+
+Clicking the “_**Open**_” button will open the selected DC configuration, that is, another window will be opened, displaying the DCC tables and variables.
+
+![](images/dcc-open-catalogue.png)
+
+In this window it is possible to directly open the catalogue and the hierarchy related to the variables of the data collection, by selecting a variable and clicking the “_**Open**_” button.
+
+### Import catalogue
+This method allows importing into the tool an EFSA catalogue without having DCF credentials. _**Note that this function should be used only by users who do not have a DCF account!**_
+
+In particular, you must have an .ecf file in your machine, which is a particular file released by EFSA. This file is actually a catalogue in a special format, which can be imported into the tool by clicking in the main menu _**File → Import catalogue**_. This opens an explorer window, which allows you to select the .ecf file you want to import. At the end of the process a notification will be shown.
+
+Note that before importing a new catalogue it necessary to close the current catalogue.
+
+### Download catalogue
+
+You can see which are the available catalogues in DCF by clicking in the main menu _**File → Download catalogue**_. This will open the following window, showing the catalogues with their scope note and version number:
+
+![](images/catalogues-download.png)
+
+Select which catalogues should be downloaded by checking the boxes located on the left of the catalogues names. Then, press the “_**Download**_” button to start the catalogues downloading process (the download progresses 
+are tracked by progress bars).
+
+Note that catalogues can be downloaded only if you are successfully logged in to the DCF.
+
+### Download DC
+A data collection configuration (DCC) is a list of tables (fact tables) which contains the variables that a data provider user should report to EFSA. In particular, each variable can be related to a specific EFSA catalogue.
+
+The EFSA catalogue browser allows downloading the configurations of the data collections the user is interested in, in order to directly visualize them into the tool. Moreover, the tool automatically detects all the catalogues involved in the chosen data collection, and downloads them into the user machine.
+
+A data collection configuration can be downloaded by clicking in the main menu _**File → Download DC**_. In particular, the following window will be opened, displaying all the data collections which are available for the user DCF account:
+
+![](images/dcc-download.png)
+
+It is possible to download the selected data collection by pressing the “_**Download**_” button. As just said, the tool will also download the catalogues involved in the selected data collection. To keep the user updated on the download progress, the following window will be opened:
+
+![](images/dcc-progress.png)
+
+Note that if the download process is not finished, then no action can be performed in the Tool.
+
+### Close catalogue
+
+Closing a catalogue means to unload all its data from the tool user interface. A catalogue can be closed simply by clicking _**File → Close catalogue**_.
+
+### Delete catalogue
+A catalogue can be deleted by clicking in the main menu _**File → Delete catalogue**_. The following window will appear, in order to select a subset of catalogues you want to delete.
+
+![](images/catalogues-delete.png)
+
+Note that it is allowed to delete catalogues only if no catalogue is opened. If a catalogue is opened, then it is necessary to close it before making deletions.
+
+### Exit
+Exit the application.
+
+
+## View
+
+### Expand node
+Expand a node of the tree, that is, all the terms that are under the selected term in the tree will be opened.
+
+### Collapse node
+Collapse a node of the tree, that is, all the terms that are under the selected term in the tree will be closed.
+
+### Collapse tree
+Collapse the navigation tree, that is, all the opened elements of the main tree will be closed.
+
+
+## Tools
+
+### Import Excel
+It is possible to import a catalogue into the tool also through an .xlsx file. The use of this method is not supervised by EFSA; therefore it should be used only by expert users. In particular, this import method works only with local catalogues. To import an .xlsx file, open a local catalogue and click in the main menu _**Tools → Import excel**_. An explorer window will appear, in order to select the .xlsx file to import. A notification will be shown as the import process finishes.
+
+### Export Excel
+Sometimes it is easier to perform general operations using an Excel worksheet, since it has some built-in functions. The EFSA catalogue browser provides a way to export an .xlsx version of a catalogue, if there is need to explore it using Excel. More precisely, open the catalogue to export and click in the main menu _**Tools → Export excel**_. An explorer window will appear, in order to select where to save the .xlsx file. A notification will appear as soon as the export process finishes.
+
+Note that it is possible to use the export .xlsx and import .xlsx together to easily modify the contents of a _**local catalogue**_.
+
+### Import pick-list
+Once a pick-list is created (e.g. by saving as .CSV a spreadsheet with the appropriate structure and content), it is sufficient to click in the main menu _**Tools → Import pick-list**_. An explorer window will be opened, in order to select the .csv file to import.
+
+### Favourite pick-list
+In order to use a pick-list, it is necessary to define which the “favourite” one is first. This can be done by selecting in the main menu _**Tools → Favourite pick-list**_. In this way the Tool will use the selected pick-list.
+The pick-list terms can be visualized by simply right clicking anywhere in the tree main panel and selecting the menu item “Favourite picklist".
+This will open a new window very similar to the one used for the recently described terms. The search bar works exactly in the same way as the one used in the recent terms window (i.e. it uses the term names to filter the results). Here, either the term codes can be copied or the term can be loaded them into the describe window to modify their predefined facets.
+This functionality helps saving time using standardized codes for encodings. Moreover, it allows avoiding encoding errors, since standardized codes are used.
+
+### Delete pick-list
+If an imported pick-list is not needed any more, it is possible to delete it by clicking in the main menu _**Tools → Delete pick-list**_.
+
+### Search preferences
+The Catalogue Browser allows customizing the search results. More precisely, it is possible to filter which type of terms should be included in the results and which implicit attributes of the terms have to be taken into consideration while searching keywords inside the terms. Note that the catalogue should have either the type of term attribute or at least one implicit attribute defined in its structure, in order to be able to use the search preferences. The search preferences can be accessed by clicking in the main menu _**Tools → Search preferences**_.
+
+### Catalogue preferences
+These preferences are general preferences related to the current catalogue. These preferences can be accessed by clicking in the main menu Tools → Catalogue preferences, and in particular the following preferences can be customized:
+
+* **Min search chars**; this value is the minimum number of characters that has to be inserted in a search panel in order to execute the search. The default value is set to 3, since searching terms using only two letters could return too many, not related, results.
+
+* **Logging**; this value can be either set to TRUE or to FALSE. A TRUE value means that a log file will be created while the Catalogue Browser is working with the current catalogue. This is needed only for de-bugging purposes and should be avoided during normal operations, since a new file is created each time the browser is opened
+
+* **Copy implicit facets**; this value can be either set to TRUE or to FALSE. A TRUE value means that implicit facets codes will be shown in the full codes in the Describe Window. Unless there are specific needs, the value should be set at FALSE, since while reporting data the implicit facets shall not be reported. This preference is ignored if the catalogue does not support implicit facets.
+
+* **Max recent terms**; the maximum number of recently described terms recorded by the tool. This preference is ignored if the catalogue does not support implicit facets.
+
+* **Enable business rules**; preference allowed only for the MTX catalogue. This value can be either set to TRUE or to FALSE. A FALSE value means that the business rules checks will be disabled in the Describe Window. Domains which are related to consumption should set this value to TRUE, since these rules were created specifically for consumption data.
+
+
+## About
+
+### Apache derby notice
+Open the Apache Derby licence. Apache derby is the SQL database used within the application.
+
+### About EFSA catalogues browser licence
+The EFSA catalogue browser is subjected to a software licence, which can be also visualized in the Tool interface. The licence can be visualized simply by clicking in the main menu _**About → About EFSA Catalogues Browser licence**_.
+
+![](images/licence.png)
+
+
+### View catalogue release note
+Each catalogue version comes with new changes in the catalogue contents. The Catalogue Browser allows viewing the changes which were made between the second-last and the last catalogue version. In particular, it is sufficient to open the catalogue of interest and then to click in the main menu _**About → View catalogue release notes**_. A window will appear showing all the operations which were made on the catalogue. Moreover, a description and a note which summarize the changes are also displayed.
+
+![](images/catalogues-release-notes.png)
+
+## DCF Login
+See [DCF login](DCFLogin).
+
