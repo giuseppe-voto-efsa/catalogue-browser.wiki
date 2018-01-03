@@ -1,3 +1,4 @@
+![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 # Installation Guide
 ## Downloading the installer
 1. Create a local folder to store the EFSA catalogues browser. For example you can create a _**C:\EFSA**_ folder.
