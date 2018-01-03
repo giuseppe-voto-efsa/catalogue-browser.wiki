@@ -1,5 +1,5 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
-# Seach panel
+# Search panel
 
 ![](images/search-panel.png)
 
