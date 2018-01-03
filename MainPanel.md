@@ -1,18 +1,12 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 # Main user interface
-As the EFSA catalogues browser is launched, the following window will appear:
 
 ![](images/main.png)
 
-## Log in to DCF
-The EFSA catalogue browser communicates directly with the Data Collection Framework (DCF) to work with the last catalogues releases. Because of this, it is necessary to log in to the DCF with valid DCF credentials to download catalogues. The DCF log in can be performed in the tool by clicking the DCF log in button in the main menu:
+1. Main menu
 
-![](images/login-btn.png)
+2. [Search panel](SearchPanel)
 
-Once the button is pressed the following window will appear:
+3. [Hierarchy selector/tree panel](TreePanel)
 
-![](images/login-form.png)
-
-Here, the DCF username and password should be inserted. The _**remember me**_ flag allows to store the credentials within the tool, in order to automatically perform the login each time the tool is launched (i.e. it avoids to retype the credentials). It is possible to log in by clicking the “_**Log in to dcf**_” button. You will be notified either if everything went well or if the credentials are wrong.
-
-If the credentials are correct, then you are now able to download the EFSA catalogues and data collection configurations.
+4. [Term information panel](TermInformationPanel)
