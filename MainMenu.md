@@ -3,14 +3,33 @@
 
 Summary of the contents:
 
-* [File](#File)
-  * [New local catalogue](#New-local-catalogue)
-  * [Open catalogue](#Open-catalogue)
-  * [Open DC config](#Open-DC-config)
-* [View](#View)
-* [Tools](#Tools)
-* [About](#About)
-* [DCF log in](#DCFLogin)
+* [File](#file)
+  * [New local catalogue](#new-local-catalogue)
+  * [Open catalogue](#open-catalogue)
+  * [Open DC config](#open-dc-config)
+  * [Import catalogue](#import-catalogue)
+  * [Download catalogue](#download-catalogue)
+  * [Download DC](#download-dc)
+  * [Close catalogue](#close-catalogue)
+  * [Delete catalogue](#delete-catalogue)
+  * [Exit](#exit)
+* [View](#view)
+  * [Expand node](#expand-node)
+  * [Collapse node](#collapse-node)
+  * [Collapse tree](#collapse-tree)
+* [Tools](#tools)
+  * [Import excel](#import-excel)
+  * [Export excel](#export-excel)
+  * [Import pick-list](#import-pick-list)
+  * [Favourite pick-list](#favourite-pick-list)
+  * [Delete pick-list](#delete-pick-list)
+  * [Search preferences](#search-preferences)
+  * [Catalogue preferences](#catalogue-preferences)
+* [About](#about)
+  * [Apache derby notice](#apache-derby-notice)
+  * [About EFSA catalogues browser licence](#about-efsa-catalogues-browser-licence)
+  * [View catalogue release notes](#view-catalogue-release-notes)
+* [DCF log in](#dcf-login)
 
 ## File
 
@@ -162,7 +181,7 @@ The EFSA catalogue browser is subjected to a software licence, which can be also
 ![](images/licence.png)
 
 
-### View catalogue release note
+### View catalogue release notes
 Each catalogue version comes with new changes in the catalogue contents. The Catalogue Browser allows viewing the changes which were made between the second-last and the last catalogue version. In particular, it is sufficient to open the catalogue of interest and then to click in the main menu _**About → View catalogue release notes**_. A window will appear showing all the operations which were made on the catalogue. Moreover, a description and a note which summarize the changes are also displayed.
 
 ![](images/catalogues-release-notes.png)
