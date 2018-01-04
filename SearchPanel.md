@@ -13,7 +13,7 @@ Another core feature which is provided by the search function is the search meth
 
 * **Any Word**; the Tool searches all the terms which contain at least one of the written keywords. Note that the order of keywords is not relevant.
 
-* **All Word**; the Tool searches all the terms which contain all the written keywords. Note that the order of keywords is not relevant.
+* **All Words**; the Tool searches all the terms which contain all the written keywords. Note that the order of keywords is not relevant.
 
 ![](images/search-types.png)
 
