@@ -2,8 +2,9 @@
 # Installation Guide
 ## Downloading the installer
 1. Create a local folder to store the EFSA catalogues browser. For example you can create a _**C:\EFSA**_ folder.
-2. Download the installer by clicking at the following link (only 64 bit):
-* [64-bit version](https://github.com/openefsa/catalogue-browser/releases/download/1.0.1/EFSA-catalogues-browser-installer-win-64bit.zip)
+2. Download the installer by selecting the appropriate version for your operating system (if your system is running Windows 10 use the 64-bit version, if not, to check whether your computer is running a 32-bit OS or 64-bit, please read this [guide from Microsoft](https://support.microsoft.com/en-us/help/827218/how-to-determine-whether-a-computer-is-running-a-32-bit-version-or-64) - the tool is currently available only for Windows platforms.):
+* [64-bit version](https://github.com/openefsa/catalogue-browser/releases/download/1.0.4/EFSA-catalogues-browser-installer-win-64bit.zip)
+* [32-bit version](https://github.com/openefsa/catalogue-browser/releases/download/1.0.4/EFSA-catalogues-browser-installer-win-32bit.zip)
 
 3. The download should automatically start. Save the zip file in the target folder.
 
@@ -16,9 +17,10 @@ The installer will allow you to check, at every run, if a new release of the too
 ## Extracting the installer
 Unzip the downloaded file (you can use any tool handling .zip files such as WinZip, [7-Zip](http://www.7-zip.org/download.html) or WinRAR) and extract the files in the target folder.
 
-The file extraction will create a sub-folder named _**EFSA-catalogues-browser-installer-win-64**_. 
+The file extraction will create a sub-folder named _**EFSA-catalogues-browser-installer-win-64**_ (or _**EFSA-catalogues-browser-installer-win-32**_ depending the downloaded version).
 The folder shall contain:
-* 2 folders named _**config**_ and _**jre1.8.0.111**_
+
+* 2 folders named _**config**_ and _**jre1.8.0.111**_ (_**jre1.8.0.152**_ if you installed the 32-bit version)
 * 1 executable file _**launcher**_ (or _**launcher.exe**_).
 
 ## Launching the application

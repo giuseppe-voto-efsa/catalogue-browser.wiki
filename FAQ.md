@@ -6,10 +6,10 @@
 Make sure to be logged in to DCF (if so, the DCF login button in the main menu should appear as disabled)
 
 ### I did not manage to log in to DCF. Why?
-Make sure you have valid DCF credentials.
+Make sure you have valid DCF credentials. If you already have them, check if  the password is expired by logging in to the [DCF website](https://dcf.efsa.europa.eu/dcf-war/dc). If so, change the DCF password and then retry to log in with the EFSA catalogues browser using the new password.
 
 ### Why the application is not able to access an internet connection?
 Probably there is a proxy issue. Check [this](ProxyConfiguration) to fix it.
 
 ### Why the application does not start?
-Make sure to have a 64 bit machine. The tool does not support 32 bit PCs yet.
+Make sure you have a 64 bit machine. The tool does not support 32 bit PCs yet.

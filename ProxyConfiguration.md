@@ -8,7 +8,7 @@ If the application is not able to detect your proxy, you will receive a connecti
 Once the proxy is configured, the application can be launched (see [Installation](Installation), Launching the application Section).
 
 ## Manual Configuration
-The proxy host name and port can be set in the _**EFSA-catalogues-browser-installer-win-64\config\proxyConfig.xml**_ file, which is contained in the directory where the application was installed.
+The proxy host name and port can be set in the _**EFSA-catalogues-browser-installer-win-64\config\proxyConfig.xml**_ file, which is contained in the directory where the application was installed (_**EFSA-TSE-data-submission-tool-installer-win-32\config\proxyConfig.xml**_ for 32-bit versions).
 This file contains the 3 entries in .xml format. In particular:
 * set the _**Proxy.Mode**_ property to MANUAL
 * put inside the _**Proxy.HostName**_ property the host name or the IP address of your proxy
