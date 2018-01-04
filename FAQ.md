@@ -12,4 +12,4 @@ Make sure you have valid DCF credentials. If you already have them, check if  th
 Probably there is a proxy issue. Check [this](ProxyConfiguration) to fix it.
 
 ### Why the application does not start?
-Make sure you have a 64 bit machine. The tool does not support 32 bit PCs yet.
+Make sure you have the correct version of the application according to your machine architecture. In particular, download the 32 bit version if your PC is 32 bit, otherwise download the 64 bit version.
