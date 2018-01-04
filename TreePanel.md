@@ -57,7 +57,7 @@ The hierarchy selector is basically an object which allows changing the hierarch
 
 
 ## Terms view settings
-The visualization of the terms in the main tree can be customized, as shown in Figure 16. These settings are located at the right of the hierarchy selector. In particular, three different visualization settings can be enabled or disabled:
+The visualization of the terms in the main tree can be customized. These settings are located at the right of the hierarchy selector. In particular, three different visualization settings can be enabled or disabled:
 
 * **Hide deprecated terms**; if enabled the deprecated terms will not be shown in the tree;
 
