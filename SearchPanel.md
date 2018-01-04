@@ -19,7 +19,7 @@ Another core feature which is provided by the search function is the search meth
 
 Moreover, it is possible to customize also the search scope using the highlighted radio buttons near the bar:
 
-* **Current hierarchy**; search in the currently opened hierarchy, as default the search current is set.
+* **Current hierarchy**; search in the currently opened hierarchy, this is the default.
 
 * **All hierarchies**; search in all the available hierarchies and facets lists (the search is performed on the complete terminology)
 
