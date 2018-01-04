@@ -50,6 +50,6 @@ All these information can be analysed in the “Reportability” tab. In particu
 
 3. **Reportable**; this is a flag which indicates if the child term is reportable or not in the related hierarchy (see 1);
 
-4. **Order among siblings**; this is an integer number which defines, given a parent term, the order of its children. In particular, in this table it is shown the order of the child term under the parent term (see 2) in the related hierarchy (see 1).
+4. **Order among siblings**; this is an integer number which defines, given a parent term, the order of its children. In particular, in this table it is shown the order of the child term under the parent term (see 1) in the related hierarchy (see 2).
 
 ![](images/term-reportability.png)
