@@ -46,6 +46,9 @@ Once the catalogue name is chosen, press the Ok button to create it. Now the new
 
 At the beginning, a local catalogue is empty, that is, it has not any term and it has just the master hierarchy named with the local catalogue name which was typed before.
 
+#### Important note
+Every catalogue must have a master hierarchy, which is, a hierarchy containing all the terms of the catalogue that are used by the other hierarchies. A hierarchy is considered as the master one if its code is equal to the catalogue code. For example, consider a catalogue with code MTX_TEST. In this case, the hierarchy with code MTX_TEST will be considered as the master hierarchy. Note that if the master hierarchy is not present, an error will be shown.
+
 ### Open catalogue
 
 Opening a catalogue means to load its data into the tool user interface, in order to make it browseable using the tool functions. You can open a catalogue by clicking _**File → Open catalogue**_. This will open the following window:
