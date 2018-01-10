@@ -9,8 +9,8 @@ Once the button is pressed the following window will appear:
 
 ![](images/login-form.png)
 
-Here, the DCF username and password should be inserted. The _**remember me**_ flag allows to store the credentials within the tool, in order to automatically perform the login each time the tool is launched (i.e. it avoids to retype the credentials). **_However, bear in mind that this will store in the database of the tool your user name and password in plain text, exposing them to possible external malicious software_**. Therefore, as specified in the [EFSA catalogues browser disclaimer](Disclaimer), EFSA _**will not**_ be responsible in case of security issues.
+Here, the DCF username and password should be inserted. The _**remember me**_ flag allows to store the credentials within the tool, in order to automatically perform the login each time the tool is launched (i.e. it avoids to retype the credentials). **_However, be aware that this will store in the database of the tool your user name and password in plain text, exposing them to possible external malicious software_**. Therefore, as specified in the [EFSA catalogues browser disclaimer](Disclaimer), EFSA _**will not**_ be responsible for related security issues.
 
 It is possible to log in by clicking the “_**Log in to dcf**_” button. You will be notified either if everything went well or if the credentials are wrong.
 
-If the credentials are correct, then you are now able to download the EFSA catalogues and data collection configurations.
+Once logged in, it is possible to download the EFSA catalogues and data collection configurations.
