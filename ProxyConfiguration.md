@@ -1,9 +1,7 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
 # Proxy Configuration
-The proxy configuration allows setting a customized proxy address which will be used by the EFSA catalogues browser to open internet connections. Note that by default the tool tries to configure the proxy address automatically, 
-therefore the proxy configuration may be not required to launch properly the application.
-If the application is not able to detect your proxy, you will receive a connection error, even if your machine is correctly connected to internet. In this case the proxy configuration is needed.
+The proxy configuration allows setting a customized proxy address which will be used by the EFSA catalogues browser to open internet connections. Note that by default the tool does not use any proxy, therefore if a proxy is indeed present in your network, you will receive a connection error, even if your machine is correctly connected to internet. In this case the proxy configuration is needed
 
 Once the proxy is configured, the application can be launched (see [Installation](Installation), Launching the application Section).
 
