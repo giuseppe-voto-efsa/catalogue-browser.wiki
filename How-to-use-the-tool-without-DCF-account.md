@@ -6,3 +6,4 @@ The procedure to import an .ecf file is described [here](MainMenu#import-catalog
 
 In the following, you can find the available .ecf files for the EFSA Catalogues, which can be imported.
 * [MTX 9.0](https://github.com/openefsa/EFSA-catalogues/releases/download/MTX-9.0/MTX.9.0.ecf)
+* [PARAM 9.1](https://github.com/openefsa/EFSA-catalogues/releases/download/PARAM-9.1/PARAM.9.1.ecf)
