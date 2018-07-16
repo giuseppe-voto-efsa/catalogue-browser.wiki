@@ -1,7 +1,7 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 * [Home](https://github.com/openefsa/catalogue-browser/wiki)
 * [Disclaimer](https://github.com/openefsa/catalogue-browser/wiki/Disclaimer)
-* [Requirements]()
+* [Requirements](https://github.com/openefsa/catalogue-browser/wiki/Requirements)
 * [Installation](https://github.com/openefsa/catalogue-browser/wiki/Installation)
   * [Proxy Configuration](https://github.com/openefsa/catalogue-browser/wiki/ProxyConfiguration)
   * [Login w/ DCF Account](https://github.com/openefsa/catalogue-browser/wiki/DCFLogin)
