@@ -163,7 +163,7 @@ This new feature (introduced in version 1.2.5 of the Catalogue browser) allows e
 Note that the .xlsx file will be stored in the following path:
 * **../app/Interpreting_Tool/Foodex2.xlsx**
 
-### Update ICT db
+### Launch ICT
 This button (**visible only when the ICT tool is correctly installed**), allows you to launch the Interpreting and checking tool directly from the Catalogue browser.
 Note that if the tool is open and the launch button is pressed then the excel file will be just refreshed since just one instance of the tool can exists per time.
 Before launching the tool, be sure that you have the latest database version or, in case you want to update it then close the tool, update the database and then reopen the tool.
