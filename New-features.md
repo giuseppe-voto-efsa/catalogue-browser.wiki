@@ -30,5 +30,5 @@
 * New release notes window when an update occurs
 * Ability to surf the main page even if other pages are opened (useful especially from the descriptive window).
 _Note that in some particular windows the user is not able to surf the main one._
-* New back and forward buttons (removed)
-* New goto voice from the term information panel (removed)
+* New back and forward buttons (**removed**)
+* New goto voice from the term information panel (**removed**)
