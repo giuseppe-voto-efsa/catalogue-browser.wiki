@@ -13,4 +13,5 @@
   * [Term Information Panel](https://github.com/openefsa/catalogue-browser/wiki/TermInformationPanel)
 * [Describe Window](https://github.com/openefsa/catalogue-browser/wiki/DescribingTerms)
 * [Catalogue Updates](https://github.com/openefsa/catalogue-browser/wiki/CheckCatalogueUpdates)
+* [Latest Changes](https://github.com/openefsa/catalogue-browser/wiki/New-features)
 * [FAQ](https://github.com/openefsa/catalogue-browser/wiki/FAQ)
