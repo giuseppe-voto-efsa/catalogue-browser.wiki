@@ -1,6 +1,9 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
 # Latest changes and improvements
+
+***
+
 ### version 1.2.5 (BETA)
 * New fixed minimum size for the search panel in the main page.
 * Added dynamic focus between the tree section and the search results, just move the mouse on the specific section and scroll.
@@ -26,9 +29,13 @@
 * Fixed a bug which was permitting to continue the export operation (from main menu) even if the close button was pressed.
 * Removed different bugs and warnings from the source code.
 
+***
+
 ### version 1.2.4
 * New release notes window when an update occurs
 * Ability to surf the main page even if other pages are opened (useful especially from the descriptive window).
 _Note that in some particular windows the user is not able to surf the main one._
 * New back and forward buttons (**removed**)
 * New goto voice from the term information panel (**removed**)
+
+***
