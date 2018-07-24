@@ -149,12 +149,13 @@ Sometimes it is easier to perform general operations using an Excel worksheet, s
 
 Note that it is possible to use the export .xlsx and import .xlsx together to easily modify the contents of a _**local catalogue**_.
 
-### Install ICT
-This button (**visible only when the ICT's folders are not present inside the app's main folder**) , allows you to install the Interpreting and checking tool (ICT) inside the catalogue browser. 
-After having installing the Catalogue browser, be sure that you have inserted the utils folder into the main one and then, use this button for installing the Interpreting and checking tool.
-Follow the complete [Interpreting and Checking Tool Guide](https://github.com/openefsa/Interpreting-and-Checking-Tool/wiki) so to successfully install the tool.
+### Download and Install ICT
+This button (**visible only when the ICT's folders are not present inside the app's main folder**) , allows you to download and install the Interpreting and checking tool (ICT) inside the catalogue browser. 
+Be sure that you are properly connected to internet before installing the tool.
+After the download process, an extraction of the zip file will be performed followed with a setting up process which will move all the needed files in each proper folder. 
+Note that once the tool has been correctly installed the download and install button will be replaced with two more buttons under the tools drop-down list in the main menu (Update ICT db and Launch ICT).
 
-Note that once the tool has been correctly installed, you must **close and restart the catalogue browser** so that it can auto-update the various components used by the tool.
+[Interpreting and Checking Tool Guide](https://github.com/openefsa/Interpreting-and-Checking-Tool/wiki)
 
 ### Update ICT db
 This button (**visible only when the ICT tool is correctly installed**) , allows you to update the ICT’s database.
