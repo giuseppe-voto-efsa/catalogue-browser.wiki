@@ -22,7 +22,7 @@ Summary of the contents:
 * [Tools](#tools)
   * [Import excel](#import-excel)
   * [Export excel](#export-excel)
-  * [Download and Install ICT](#install-ict)
+  * [Download and Install ICT](#download-and-install-ict)
   * [Update ICT db](#update-ict-db)
   * [Launch ICT](#launch-ict)
   * [Import pick-list](#import-pick-list)
