@@ -18,6 +18,7 @@ The installer will allow you to check, at every run, if a new release of the too
 Unzip the downloaded file (you can use any tool handling .zip files such as WinZip, [7-Zip](http://www.7-zip.org/download.html) or WinRAR) and extract the files in the target folder.
 
 The file extraction will create a sub-folder named _**EFSA-catalogues-browser-installer-win-64**_ (or _**EFSA-catalogues-browser-installer-win-32**_ depending the downloaded version).
+**Pay attention to the name of the folder which must not contain spaces that can cause a general malfunction of the system.**
 The folder shall contain:
 
 * 2 folders named _**config**_ and _**jre1.8.0.111**_ (_**jre1.8.0.152**_ if you installed the 32-bit version)
