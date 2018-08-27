@@ -19,7 +19,7 @@ Unzip the downloaded file (you can use any tool handling .zip files such as WinZ
 
 The file extraction will create a sub-folder named _**EFSA-catalogues-browser-installer-win-64**_ (or _**EFSA-catalogues-browser-installer-win-32**_ depending the downloaded version).
 
-**Pay attention to the name of the folder which must not contain spaces that can cause a general malfunction of the system.**
+**_Pay attention to the name of the folder which must not contain spaces that can cause a general malfunction of the system._**
 
 The folder shall contain:
 
