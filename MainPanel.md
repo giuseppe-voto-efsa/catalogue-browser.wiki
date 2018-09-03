@@ -1,7 +1,7 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 # Main user interface
 
-![](images/main.png)
+![](images/main1.png)
 
 1. [Main menu](MainMenu), here you can download and open catalogues/data collections configurations, import/export excel files, set the preferences and much more. You can also log in to DCF from here.
 
