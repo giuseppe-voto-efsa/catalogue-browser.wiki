@@ -1,7 +1,5 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
-![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
-
 ## Installation process for internal EFSA's users
 1. Create a local folder to store the EFSA catalogues browser into the _D:\PortableApps_ folder so to avoid issues with the antivirus. For example you can create a _**D:\PortableApps\EFSA**_ folder.
 
