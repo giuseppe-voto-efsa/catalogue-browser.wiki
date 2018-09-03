@@ -3,8 +3,8 @@
 
 ![](images/main1.png)
 
-1. [Main menu](MainMenu): consists of a composite list of drop-down buttons that allow you to interact with the most important components of the system. These buttons are accessible from the majority of windows, excluding windows that display errors and require input from the user.
+1. **[Main menu](MainMenu)**: consists of a composite list of drop-down buttons that allow you to interact with the most important components of the system. These buttons are accessible from the majority of windows, excluding windows that display errors and require input from the user.
 
-2. [Search panel](SearchPanel): provides a powerful and flexible search function to quickly find specific terms through a catalogue. The principle search function is accessible from the main page of the Catalogue browser and it allows searching several fields related to the terms. A search can be executed in different ways, but the most common one consists in searching a term through its name or a part of it. Remember that terms can be searched through any names, codes and implicit attributes values (or a substring of them) related to them but not through the scope notes.
+2. **[Search panel](SearchPanel)**: provides a powerful and flexible search function to quickly find specific terms through a catalogue. The principle search function is accessible from the main page of the Catalogue browser and it allows searching several fields related to the terms. A search can be executed in different ways, but the most common one consists in searching a term through its name or a part of it. Remember that terms can be searched through any names, codes and implicit attributes values (or a substring of them) related to them but not through the scope notes.
 
-3. [Hierarchy selector/tree panel](TreePanel): in this section of the main page it is possible to browse the catalogue terms and hierarchies as well as having the specific information regarding the selected term into the tree view into the [Term information panel](TermInformationPanel).
+3. **[Tree panel](TreePanel)**: in this section of the main page it is possible to browse the catalogue terms and hierarchies using the tree view as well as having the specific information regarding the selected term into the [Term information panel](TermInformationPanel).
