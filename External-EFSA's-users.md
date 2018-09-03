@@ -1,7 +1,9 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
 ## Installation process for external EFSA's users
-1. Create a local folder to store the EFSA catalogues browser. For example you can create a _**C:\EFSA**_ folder. ![](images/install1.PNG)
+1. Create a local folder to store the EFSA catalogues browser. For example you can create a _**C:\EFSA**_ folder.
+
+   ![](images/install1.PNG)
 
 2. Download the installer by selecting the appropriate version for your operating system. Check whether your computer is running a 32-bit OS or 64-bit by following the [guide from Microsoft](https://support.microsoft.com/en-us/help/827218/how-to-determine-whether-a-computer-is-running-a-32-bit-version-or-64):
    * [Catalogue browser 64bit](https://github.com/openefsa/catalogue-browser/releases/download/1.2.5/EFSA-catalogues-browser-installer-win-64bit.zip)
@@ -18,8 +20,11 @@
 
    ![](images/install2.PNG)
 
-5. Double click on the 'launcher.exe' file to start the installation. This will automatically check on GitHub the latest available release of the EFSA catalogues browser and will download it into your local machine, hence make sure to have an available internet connection before launching the application. Once complete, the program will automatically open (allow up to 5 minutes for this depending on the operating system) the main page will look as following: ![](images/install3.PNG)
-If you can see the main page correctly without having received any error, then continue the guide with the [first software configuration](https://github.com/openefsa/catalogue-browser/wiki/First-Configuration).
+5. Double click on the 'launcher.exe' file to start the installation. This will automatically check on GitHub the latest available release of the EFSA catalogues browser and will download it into your local machine, hence make sure to have an available internet connection before launching the application. Once complete, the program will automatically open (allow up to 5 minutes for this depending on the operating system) the main page will look as following: 
+
+   ![](images/install3.PNG)
+
+   If you can see the main page correctly without having received any error, then continue the guide with the [first software configuration](https://github.com/openefsa/catalogue-browser/wiki/First-Configuration).
 
 6. If the following error message appears after launching the application then you do not have
 admin rights to your computer. You can either try to install the software in the D drive as
