@@ -1,6 +1,5 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
-# Requirements
 * **EFSA folder**: Create a local folder named “EFSA” in the main directory of the C drive. The catalogue browser installation files will be stored here (_C:\EFSA_).
   * _For EFSA internal users only_: To avoid issues with antivirus create a folder in the following path _D:\PortableApps_ and install the tool in this location.
 
