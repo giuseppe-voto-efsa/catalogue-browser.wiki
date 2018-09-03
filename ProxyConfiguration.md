@@ -11,9 +11,10 @@ This file contains the 3 entries in .xml format. In particular:
 * put inside the _**Proxy.Port**_ property the port which is listened by your proxy (in most of the cases this is 8080)
 
 The final configuration should appear as the following:
-    \<entry key="Proxy.Mode"\>_**MANUAL**_\</entry\>
-    \<entry key="Proxy.HostName"\>_**your.proxy.hostname**_\</entry\>
-    \<entry key="Proxy.Port"\>_**yourport**_\</entry\>
+
+    <entry key="Proxy.Mode">MANUAL</entry>
+    <entry key="Proxy.HostName">your.proxy.hostname</entry>
+    <entry key="Proxy.Port">yourport</entry>
 
 ## Automatic Configuration
 It is also possible to set the _**Proxy.Mode**_ property to AUTO. In this case other settings will be ignored and the tool will try to identify proxy settings automatically.
