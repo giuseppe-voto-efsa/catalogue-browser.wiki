@@ -20,7 +20,7 @@
 
 ![](images/install2.png)
 
-5. Double click on the 'launcher.exe' file to start the installation. This will automatically check on GitHub the latest available release of the EFSA catalogues browser and will download it into your local machine, hence make sure to have an available internet connection before launching the application.
+5. Double click on the 'launcher.exe' file to start the installation. This will automatically check on GitHub the latest available release of the EFSA catalogues browser and will download it into your local machine, hence make sure to have an available internet connection before launching the application. Once complete, the program will automatically open (allow up to 5 minutes for this depending on the operating system). The main page will look as following:
 
 ![](images/install3.png)
 
