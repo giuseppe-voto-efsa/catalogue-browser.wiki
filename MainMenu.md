@@ -61,7 +61,7 @@ Opening a catalogue related to loading data into the tool user interface, in ord
 From the appearing list of catalogues, select the catalogue you want to open and press the ‘Open’ button. Both official and local catalogues are present at this stage. Local catalogues are marked by a ‘Not applicable’ version and a ‘Local catalogue’ status.
 Once a catalogue is opened, its data will load and the catalogue label will reflect the catalogue code and version.
 
-Note that a catalogue can be opened only if it was previously downloaded/imported.
+_Note that a catalogue can be opened only if it was previously downloaded/imported._
 
 ### Open DC config
 The tool allows the visualisation of a previously downloaded Data Collection Configuration (DCC). This means that all the tables and variables involved in each downloaded data collection can be checked.
@@ -79,36 +79,33 @@ In particular, you must have an .ecf file on your computer. This is a customised
 A browsing window opens allowing you to select the .ecf file you want to import. A notification will be displayed when the process is successfully completed. 
 Currently, the FoodEx2 catalogue is the only offline catalogue available in .ecf form. This can be downloaded from the [Login w/o DCF Account](https://github.com/openefsa/catalogue-browser/wiki/Use-the-tool-without-DCF-account) section.
 
-Note that before importing a new catalogue it necessary to close the current catalogue.
+_Note that before importing a new catalogue it necessary to close the current catalogue._
 
 ### Download catalogue
-
-You can see which are the available catalogues in DCF by clicking in the main menu _**File → Download catalogue**_. This will open the following window, showing the catalogues with their scope note and version number:
+You can see which catalogues are available in DCF by clicking on the main menu **File → Download catalogue**. The following window opens showing the catalogues with their scope note and version number:
 
 ![](images/catalogues-download.png)
 
-Select which catalogues should be downloaded by checking the boxes located on the left of the catalogues names. Then, press the “_**Download**_” button to start the catalogues downloading process (the download progresses 
-are tracked by progress bars).
+Select which catalogues should be downloaded by checking the boxes located on the left of the catalogues names. Then, press the ‘Download’ button to start the catalogues downloading process (the download progresses are tracked by progress bars) .
 
-Note that catalogues can be downloaded only if you are successfully logged in to the DCF.
+_Note that catalogues can be downloaded only if you are successfully logged in to the DCF._
 
 ### Download DC
 A data collection configuration (DCC) is a list of tables (fact tables) which contains the variables that a data provider user should report to EFSA. In particular, each variable can be related to a specific EFSA catalogue.
 
-The EFSA catalogue browser allows downloading the configurations of the data collections the user is interested in, in order to directly visualize them into the tool. Moreover, the tool automatically detects all the catalogues involved in the chosen data collection, and downloads them into the user machine.
+The EFSA catalogue browser allows downloading the configurations of the data collections the user is interested in, in order to directly visualise them into the tool. Moreover, the tool automatically detects all the catalogues involved in the chosen data collection, and downloads them into the user's computer.
 
-A data collection configuration can be downloaded by clicking in the main menu _**File → Download DC**_. In particular, the following window will be opened, displaying all the data collections which are available for the user DCF account:
+A data collection configuration can be downloaded by clicking in the main menu **File → Download DC**. In particular, the example bellow display all the data collections which are available for the user DCF account:
 
 ![](images/dcc-download.png)
 
-It is possible to download the selected data collection by pressing the “_**Download**_” button. As just said, the tool will also download the catalogues involved in the selected data collection. To keep the user updated on the download progress, the following window will be opened:
+It is possible to download the selected data collection by pressing the 'Download' button. As described above, the tool will also download the catalogues involved in the selected data collection. To keep the user updated on the download progress, a window with the download progress will appear .
 
 ![](images/dcc-progress.png)
 
-Note that if the download process is not finished, then no action can be performed in the Tool.
+_Note that if the download process is not finished, then no action can be performed in the Tool._
 
 ### Close catalogue
-
 Closing a catalogue means to unload all its data from the tool user interface. A catalogue can be closed simply by clicking _**File → Close catalogue**_.
 
 ### Delete catalogue
