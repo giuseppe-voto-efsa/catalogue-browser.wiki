@@ -37,6 +37,8 @@ Summary of the contents:
 * [DCF log in](#dcf-login)
 
 ## File
+The ‘File’ menu item is a graphical control element, which contains all the commands relating to the handling of catalogues.
+![](images/file.png)
 
 ### New local catalogue
 The EFSA catalogue browser allows you to create your own catalogue for personal uses. These catalogues are named _**local catalogues**_, and they can be created by clicking in the main menu _**File → New local catalogue**_. The following window will be opened asking to type the catalogue name needed for the new local catalogue:
