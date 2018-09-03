@@ -1,5 +1,5 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
-# Describing terms
+
 The describe feature is the most important function of the program as it allows you to create complex codes using facets. Therefore, this functionality is only enabled for catalogues that have facets available (such as the MTX (FoodEx2 Matrix) catalogue). In the following subsections some of the most important components of this feature will be presented together with a series of examples.
 
 ## Description starting from the base term
