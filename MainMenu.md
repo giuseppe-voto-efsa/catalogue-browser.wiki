@@ -176,7 +176,7 @@ These preferences are general preferences related to the current catalogue. Thes
 ## Tools for MTX (FoodEx2 Matrix) catalogue
 The ‘Tools’ item provide additional functions when the MTX (FoodEx2 Matrix) catalogue is open in the browser.
 
-![](images/tools_foodex1.png) ![](images/tools_foodex2.png)
+![](images/tools_foodex1.png; images/tools_foodex2.png)
 
 ### Download and Install ICT
 This button (**visible only when the ICT's folders are not present inside the app's main folder**) , allows you to download and install the Interpreting and checking tool (ICT) inside the catalogue browser. 
