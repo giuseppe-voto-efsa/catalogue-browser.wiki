@@ -1,6 +1,7 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 # Describing terms
-The describe function allows creating complex term encodings using facets. Therefore, this functionalities is enabled only for catalogues which have facets, as the FoodEx2 catalogue.
+The describe feature is the most important function of the program as it allows you to create complex codes using facets. Therefore, this functionality is only enabled for catalogues that have facets available (such as the MTX (FoodEx2 Matrix) catalogue). In the following subsections some of the most important components of this feature will be presented together with a series of examples.
+
 ## Description starting from the base term
 It is possible to describe (i.e. adding facet descriptors) a term contained in the tree panel by right clicking it and choosing the menu item _**Describe**_, in order to open the Describe Window. The selected element will be treated as base term for the describe function, and its code will automatically be loaded into the Describe window.
 
