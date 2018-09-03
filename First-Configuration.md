@@ -11,7 +11,7 @@ network.
 By clicking on the ‘Test the connection’ button you request the software to send a message to the
 server. If a response message is sent back then a subsequent window will be opened, which will
 inform you that the connection is successfully enabled. In this case you are ready to login in the
-application (Login and first interaction).
+application [Login w/ DCF account](https://github.com/openefsa/catalogue-browser/wiki/DCFLogin).
 
 ![](images/fi1.png)
 
