@@ -51,6 +51,7 @@ A pick-list is a CSV semi-colon separated file; therefore, it can be generated a
 * **Pick-list elements:** this is the name, which will be visualised in the Pick-list window to identify the term. This name is not only used for visualisation purposes, since the search inside the Pick-list window uses only this name as search field. Therefore, it could be useful to insert in the name keywords or codes which discriminate the terms, in order to be able to find what you need simply using the search bar function.
 * **Pick-list code:** this is the encoding which contains the base term and all the explicit facet descriptors following the code standard pattern:
     _**(BaseTermCode#FacetHeader1.FacetCode1$FacetHeader2.FacetCode2$...)**_
+
 The implicit facet descriptors should not be included in this encoding, because they are already present in the classification system. This field is used to load the base term and all the added facet descriptors into the Describe window. Once the pick-list is created, it is possible to import it. Then, this pick-list should be set as the favorite one, in order to be used. If codes, which do not exist in the catalogue, are used, the Tool will not allow loading these terms into the describe window. 
 
 
