@@ -2,7 +2,7 @@
 
 # Term information panel
 
-![](images/term-naming-panel.png)
+![](images/term-naming.png)
 
 The tool provides a way to read the information contained in each term. In particular, it is sufficient to select a term in the main tree and all the term information will be displayed in the right side of the tool. The data are subdivided into three tabs, which are:
 
