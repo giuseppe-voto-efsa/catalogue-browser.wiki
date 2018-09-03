@@ -13,4 +13,4 @@ server. If a response message is sent back then a subsequent window will be open
 inform you that the connection is successfully enabled. In this case you are ready to login in the
 application (Login and first interaction).
 
-![](fi1.png)
+![](images/fi1.png)
