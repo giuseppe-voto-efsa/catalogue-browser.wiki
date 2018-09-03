@@ -121,19 +121,23 @@ In order to exit the application, click in the main menu **File → Exit**.
 
 ## View
 The ‘View’ item contains all the commands relating to how the items inside the tree should be displayed.
+
 ![](images/view.png)
 
 ### Expand node
-Expand a node of the tree, that is, all the terms that are under the selected term in the tree will be opened.
+Expand a tree node i.e. all terms under a selected term in the tree will be opened.
 
 ### Collapse node
-Collapse a node of the tree, that is, all the terms that are under the selected term in the tree will be closed.
+Collapse a tree node i.e. all terms under a selected term in the tree will be closed.
 
 ### Collapse tree
-Collapse the navigation tree, that is, all the opened elements of the main tree will be closed.
+Collapse the navigation shaft i.e. all open elements of the main shaft will be closed.
 
 
 ## Tools
+The ‘Tools’ item handles all the commands regarding import/export excel file and other user customisations.
+
+![](images/tools.png)
 
 ### Import Excel
 It is possible to import a catalogue into the tool also through an .xlsx file. The use of this method is not supervised by EFSA; therefore it should be used only by expert users. In particular, this import method works only with local catalogues. To import an .xlsx file, open a local catalogue and click in the main menu _**Tools → Import excel**_. An explorer window will appear, in order to select the .xlsx file to import. A notification will be shown as the import process finishes.
