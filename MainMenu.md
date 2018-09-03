@@ -17,10 +17,12 @@ Summary of the contents:
   * [Close catalogue](#close-catalogue)
   * [Delete catalogue](#delete-catalogue)
   * [Exit](#exit)
+
 * [View](#view)
   * [Expand node](#expand-node)
   * [Collapse node](#collapse-node)
   * [Collapse tree](#collapse-tree)
+
 * [Tools](#tools)
   * [Import excel](#import-excel)
   * [Export excel](#export-excel)
@@ -29,14 +31,17 @@ Summary of the contents:
   * [Delete pick-list](#delete-pick-list)
   * [Search preferences](#search-preferences)
   * [Catalogue preferences](#catalogue-preferences)
-* [Tools for MTX(FoodEx2 Matrix) catalogue]()
-    * [Download and Install ICT](#download-and-install-ict)
-    * [Update ICT db](#update-ict-db)
-    * [Launch ICT](#launch-ict)
+
+* [Tools for MTX(FoodEx2 Matrix) catalogue](#tools-for-mtx(foodex2-matrix)-catalogue)
+  * [Download and Install ICT](#download-and-install-ict)
+  * [Update ICT db](#update-ict-db)
+  * [Launch ICT](#launch-ict)
+
 * [About](#about)
   * [Apache derby notice](#apache-derby-notice)
   * [About EFSA catalogues browser licence](#about-efsa-catalogues-browser-licence)
   * [View catalogue release notes](#view-catalogue-release-notes)
+
 * [DCF log in](#dcf-login)
 
 ## File
@@ -149,22 +154,19 @@ Sometimes it is easier to perform general operations using an Excel worksheet, s
 _Please, note that it is possible to use the export ‘.xlsx’ and import ‘.xlsx’ together to easily modify the contents of a local catalogue._
 
 ### Import pick-list
-Once a pick-list is created (e.g. by saving as .CSV a spreadsheet with the appropriate structure and content), it is sufficient to click in the main menu _**Tools → Import pick-list**_. An explorer window will be opened, in order to select the .csv file to import.
+Once a pick-list is created (e.g. by saving as .CSV a spreadsheet with the appropriate structure and content), it is sufficient to click in the main menu **Tools → Import pick-list**. An explorer window will be opened, in order to select the .csv file to import.
 
 ### Favourite pick-list
-In order to use a pick-list, it is necessary to define which the “favourite” one is first. This can be done by selecting in the main menu _**Tools → Favourite pick-list**_. In this way the Tool will use the selected pick-list.
-The pick-list terms can be visualized by simply right clicking anywhere in the tree main panel and selecting the menu item “Favourite picklist".
-This will open a new window very similar to the one used for the recently described terms. The search bar works exactly in the same way as the one used in the recent terms window (i.e. it uses the term names to filter the results). Here, either the term codes can be copied or the term can be loaded them into the describe window to modify their predefined facets.
-This functionality helps saving time using standardized codes for encodings. Moreover, it allows avoiding encoding errors, since standardized codes are used.
+In order to use a pick-list, it is necessary to define first, which is the ‘favourite’ one. This can be done by selecting in the main menu **Tools → Favourite pick-list**. This way the software will use the selected pick-list. The pick-list terms can be visualised by simply right clicking anywhere in the tree main panel and selecting the menu item ‘Favourite picklist’. This will open a new window very similar to the one used for the recently described terms. The search bar works exactly in the same way as the one used in the recent terms window (i.e. it uses the term names to filter the results). Here, either the term codes can be copied or the term can be loaded into the describe window in order to modify their predefined facets. This functionality helps saving time and avoiding encoding errors, since it’s using standardised codes.
 
 ### Delete pick-list
-If an imported pick-list is not needed any more, it is possible to delete it by clicking in the main menu _**Tools → Delete pick-list**_.
+If an imported pick-list is not needed any more, it is possible to delete it by clicking in the main menu **Tools → Delete pick-list**.
 
 ### Search preferences
-The Catalogue Browser allows customizing the search results. More precisely, it is possible to filter which type of terms should be included in the results and which implicit attributes of the terms have to be taken into consideration while searching keywords inside the terms. Note that the catalogue should have either the type of term attribute or at least one implicit attribute defined in its structure, in order to be able to use the search preferences. The search preferences can be accessed by clicking in the main menu _**Tools → Search preferences**_.
+The Catalogue browser allows a customisation of search results. More precisely, it is possible to filter which type of terms should be included in the results and which implicit attributes of the terms have to be taken into consideration while searching keywords inside the terms. Please, note that the catalogue should have either the type of term attribute or at least one implicit attribute defined in its structure, in order to be able to use the search preferences. The search preferences can be accessed by clicking in the main menu **Tools → Search preferences**.
 
 ### Catalogue preferences
-These preferences are general preferences related to the current catalogue. These preferences can be accessed by clicking in the main menu Tools → Catalogue preferences, and in particular the following preferences can be customized:
+These preferences are general preferences related to the current catalogue. These preferences can be accessed by clicking in the main menu **Tools → Catalogue preferences**. The following preferences can be customized:
 
 * **Min search chars**; this value is the minimum number of characters that has to be inserted in a search panel in order to execute the search. The default value is set to 3, since searching terms using only two letters could return too many, not related, results.
 
@@ -176,8 +178,8 @@ These preferences are general preferences related to the current catalogue. Thes
 
 * **Enable business rules**; preference allowed only for the MTX catalogue. This value can be either set to TRUE or to FALSE. A FALSE value means that the business rules checks will be disabled in the Describe Window. Domains which are related to consumption should set this value to TRUE, since these rules were created specifically for consumption data.
 
-
 ## Tools for MTX (FoodEx2 Matrix) catalogue
+
 The ‘Tools’ item provide additional functions when the MTX (FoodEx2 Matrix) catalogue is open in the browser.
 
 ### Download and Install ICT
