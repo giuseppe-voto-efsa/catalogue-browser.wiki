@@ -6,7 +6,7 @@ The EFSA Catalogue browser displays the terms of a catalogue using a tree struct
 * A term could be both a parent and a child.
 As the higher levels of the tree are opened (i.e. you go deeper in the ‘branch’), then detailed terms will appear until the last level term is reached (‘leaf’).
 
-![](images/tree.png)
+  ![](images/tree.png)
 
 ## Expanding and collapsing the tree
 The catalogue terms can be browsed by expanding and collapsing the tree nodes, which means opening and closing branches of terms. The children of a parent term can be visualised simply by left clicking the white arrow placed in the left of the term name. Similarly, opened children of a parent term can be closed by left clicking again the black arrow.
