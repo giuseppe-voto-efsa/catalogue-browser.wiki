@@ -60,11 +60,7 @@ Opening a catalogue related to loading data into the tool user interface, in ord
 ![](images/catalogues-open.png)
 
 From the appearing list of catalogues, select the catalogue you want to open and press the ‘Open’ button. Both official and local catalogues are present at this stage. Local catalogues are marked by a ‘Not applicable’ version and a ‘Local catalogue’ status.
-Once a catalogue is opened, its data will load and the catalogue label will reflect the catalogue code and version .
-
-Once a catalogue is opened, its data will be loaded and the catalogue label will change showing the catalogue code and version, as shown in the following figure:
-
-![](images/catalogues-label.png)
+Once a catalogue is opened, its data will load and the catalogue label will reflect the catalogue code and version.
 
 Note that a catalogue can be opened only if it was previously downloaded/imported.
 
