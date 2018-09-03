@@ -65,17 +65,15 @@ Once a catalogue is opened, its data will load and the catalogue label will refl
 Note that a catalogue can be opened only if it was previously downloaded/imported.
 
 ### Open DC config
-The tool allows visualizing a previously downloaded DCC. This means that all the tables and variables involved in each downloaded data collection can be checked.
-
-A DCC can be opened by clicking in the main menu _**File → Open DC config**_. This opens the following window , listing all the downloaded data collections: 
+The tool allows the visualisation of a previously downloaded Data Collection Configuration (DCC). This means that all the tables and variables involved in each downloaded data collection can be checked.
+A DCC can be opened by clicking in the main menu **File → Open DC config**. A new window opens, listing all the downloaded data collections.
 
 ![](images/dcc-open.png)
 
-Clicking the “_**Open**_” button will open the selected DC configuration, that is, another window will be opened, displaying the DCC tables and variables.
+In this window it is possible to directly open the catalogue and the hierarchy related to the variables of the data collection, by selecting a variable and clicking the ‘Open’ button.
 
 ![](images/dcc-open-catalogue.png)
 
-In this window it is possible to directly open the catalogue and the hierarchy related to the variables of the data collection, by selecting a variable and clicking the “_**Open**_” button.
 
 ### Import catalogue
 This method allows importing into the tool an EFSA catalogue without having DCF credentials. _**Note that this function should be used only by users who do not have a DCF account!**_
