@@ -147,7 +147,9 @@ Sometimes it is easier to perform general operations using an Excel worksheet, s
 
 _Please, note that it is possible to use the export ‘.xlsx’ and import ‘.xlsx’ together to easily modify the contents of a local catalogue._
 
-### Download and Install ICT
+### Only for MTX(FoodEx2 Matrix) catalogue
+
+#### Download and Install ICT
 This button (**visible only when the ICT's folders are not present inside the app's main folder**) , allows you to download and install the Interpreting and checking tool (ICT) inside the catalogue browser. 
 Be sure that you are properly connected to internet before installing the tool.
 After the download process, an extraction of the zip file will be performed followed with a setting up process which will move all the needed files in each proper folder. 
@@ -155,14 +157,14 @@ Note that once the tool has been correctly installed the download and install bu
 
 [Interpreting and Checking Tool Guide](https://github.com/openefsa/Interpreting-and-Checking-Tool/wiki)
 
-### Update ICT db
+#### Update ICT db
 This button (**visible only when the ICT tool is correctly installed**) , allows you to update the ICT’s database.
 This new feature (introduced in version 1.2.5 of the Catalogue browser) allows exporting the current opened version of the MTX catalogue in a customized mode for the interpreting tool. This will be exported as an .xlsx format file in which will reside all the information used by tool. 
 
 Note that the .xlsx file will be stored in the following path:
 * **../app/Interpreting_Tool/Foodex2.xlsx**
 
-### Launch ICT
+#### Launch ICT
 This button (**visible only when the ICT tool is correctly installed**), allows you to launch the Interpreting and checking tool directly from the Catalogue browser.
 Note that if the tool is open and the launch button is pressed then the excel file will be just refreshed since just one instance of the tool can exists per time.
 Before launching the tool, be sure that you have the latest database version or, in case you want to update it then close the tool, update the database and then reopen the tool.
