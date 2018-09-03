@@ -7,4 +7,4 @@
 
 2. **[Search panel](SearchPanel)**: provides a powerful and flexible search function to quickly find specific terms through a catalogue. The principle search function is accessible from the main page of the Catalogue browser and it allows searching several fields related to the terms. A search can be executed in different ways, but the most common one consists in searching a term through its name or a part of it. Remember that terms can be searched through any names, codes and implicit attributes values (or a substring of them) related to them but not through the scope notes.
 
-3. **[Tree panel](Tree-Term-Panel)**: in this section of the main page it is possible to browse the catalogue terms and hierarchies using the tree view as well as having the specific information regarding the selected item through the **[Term information panel](TermInformationPanel)**.
+3. **[Tree panel](Tree-Term-Panel)**: in this section of the main page it is possible to browse the catalogue terms and hierarchies using the tree view as well as having the specific information regarding the selected item through the **[Term information panel](Term-Informational-Panel)**.
