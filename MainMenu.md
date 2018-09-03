@@ -55,11 +55,12 @@ Every catalogue must have a master hierarchy, which is, a hierarchy containing a
 
 ### Open catalogue
 
-Opening a catalogue means to load its data into the tool user interface, in order to make it browseable using the tool functions. You can open a catalogue by clicking _**File → Open catalogue**_. This will open the following window:
+Opening a catalogue related to loading data into the tool user interface, in order to browse it using the tool functions. You can open a catalogue by clicking **File → Open catalogue**. 
 
 ![](images/catalogues-open.png)
 
-Select which catalogue you want to open and press the "_**Open**_" button to confirm the choice. Here are present both official and local catalogues. Local catalogues are marked by a “_**Not applicable**_” version and a “_**Local catalogue**_” status.
+From the appearing list of catalogues, select the catalogue you want to open and press the ‘Open’ button. Both official and local catalogues are present at this stage. Local catalogues are marked by a ‘Not applicable’ version and a ‘Local catalogue’ status.
+Once a catalogue is opened, its data will load and the catalogue label will reflect the catalogue code and version .
 
 Once a catalogue is opened, its data will be loaded and the catalogue label will change showing the catalogue code and version, as shown in the following figure:
 
