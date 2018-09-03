@@ -29,12 +29,12 @@ The Catalogue browser provides the user with a way to customise the search resul
 
 * Example of **Exact Match** search using “kiwi” and “frui” as search keywords. The tool retrieves all the terms which contain in full “kiwi” and “frui”. This means that searching “kiwi ruit” (f is missing) will not find the term called “kiwi fruits”. 
 
-![](images/search-exact.png)
+  ![](images/search-exact.png)
 
 * Example of **Any Word** search with “kiwi” and “ruit” as search keywords. The tool retrieves all the terms which contain at least one of the keywords. This means that the Tool will return all the terms that contains the word “kiwi” or the word “ruit”. Note that in this case even if the ‘f’ of ‘fruit’ is missing, nevertheless all the terms are found, because the two keywords are searched independently.
 
-![](images/search-any.png)
+  ![](images/search-any.png)
 
 * Example of **All Words** search with “kiwi” and “frui” as search keywords. The Tool retrieves all the terms which contain both the keywords. Practically, this search method relaxes the constraint imposed by the Exact Match method.
 
-![](images/search-all.png)
+  ![](images/search-all.png)
