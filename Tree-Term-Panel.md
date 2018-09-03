@@ -50,4 +50,4 @@ The visualisation of the terms in the main tree can be customised. These setting
 
 * **Hide terms codes:** if enabled the code of the terms will be removed from the tree, in order to make clearer the visualization.
 
-  ![](images/term-view-settings.png)
+![](images/term-view-settings.png)
