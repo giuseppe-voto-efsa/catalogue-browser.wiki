@@ -41,6 +41,7 @@ Summary of the contents:
   * [Apache derby notice](#apache-derby-notice)
   * [About EFSA catalogues browser licence](#about-efsa-catalogues-browser-licence)
   * [View catalogue release notes](#view-catalogue-release-notes)
+  * [View Catalogue browser release notes](#view-catalogue-browser-release-notes)
 
 * [DCF log in](#dcf-login)
 
@@ -175,44 +176,39 @@ These preferences are general preferences related to the current catalogue. Thes
 
 ## Tools for MTX (FoodEx2 Matrix) catalogue
 The ‘Tools’ item provide additional functions when the MTX (FoodEx2 Matrix) catalogue is open in the browser.
+Check the [Interpreting and Checking Tool Guide](https://github.com/openefsa/Interpreting-and-Checking-Tool/wiki) for more information.
 
-![](images/tools_foodex1.png; images/tools_foodex2.png)
+![](images/tools_foodex1.png)
 
 ### Download and Install ICT
-This button (**visible only when the ICT's folders are not present inside the app's main folder**) , allows you to download and install the Interpreting and checking tool (ICT) inside the catalogue browser. 
-Be sure that you are properly connected to internet before installing the tool.
-After the download process, an extraction of the zip file will be performed followed with a setting up process which will move all the needed files in each proper folder. 
-Note that once the tool has been correctly installed the download and install button will be replaced with two more buttons under the tools drop-down list in the main menu (Update ICT db and Launch ICT).
+This item, visible only when the ICT is not installed and the MTX catalogue is the currently opened catalogue in the Catalogue browser, allows the user to download and install the Interpreting and checking tool (ICT) inside the Catalogue browser. Please, be sure that you are properly connected to internet before installing the tool. After the download process, an extraction of the zip file will be performed followed by a setting up process, which will move all the needed files in each proper folder **automatically**! 
 
-[Interpreting and Checking Tool Guide](https://github.com/openefsa/Interpreting-and-Checking-Tool/wiki)
+_Please, note that once the tool has been correctly installed the download and install item will be replaced with two more items under the tools drop-down list in the main menu (Update ICT db and Launch ICT)._
+
+![](images/tools_foodex2.png)
 
 ### Update ICT db
-This button (**visible only when the ICT tool is correctly installed**) , allows you to update the ICT’s database.
-This new feature (introduced in version 1.2.5 of the Catalogue browser) allows exporting the current opened version of the MTX catalogue in a customized mode for the interpreting tool. This will be exported as an .xlsx format file in which will reside all the information used by tool. 
-
-Note that the .xlsx file will be stored in the following path:
-* **../app/Interpreting_Tool/Foodex2.xlsx**
+This item,, visible only and only if the ICT is correctly installed and the MTX catalogue is the currently opened catalogue in the Catalogue browser, allows the user to update the ICT’s database. This new feature (introduced in version 1.2.5 of the Catalogue browser) allows exporting the current opened version of the MTX catalogue in a customised mode. This will be exported as an '.xlsx' format file in which will reside all the information used by tool. Please, note that the '.xlsx' file will be stored in the following path: _'../app/Interpreting_Tool/Foodex2.xlsx’_
 
 ### Launch ICT
-This button (**visible only when the ICT tool is correctly installed**), allows you to launch the Interpreting and checking tool directly from the Catalogue browser.
-Note that if the tool is open and the launch button is pressed then the excel file will be just refreshed since just one instance of the tool can exists per time.
-Before launching the tool, be sure that you have the latest database version or, in case you want to update it then close the tool, update the database and then reopen the tool.
+This item, visible only and only if the ICT is correctly installed and the MTX catalogue is the currently opened catalogue in the Catalogue browser, allows the user to launch the ICT directly from the Catalogue browser. Please, note that if the tool is open and the launch button is pressed then the excel file will be just refreshed since just one instance of the tool can exists per time. Before launching the tool, please, be sure that you have the latest database version or, in case you want to update it then close the tool, update the database and then restart the ICT.
 
 ## About
+From this item you can access the commands that allow you to view all the information regarding the latest software and catalogues updates as well as license of usage.
+
+![](images/about.png)
 
 ### Apache derby notice
 Open the Apache Derby licence. Apache derby is the SQL database used within the application.
 
 ### About EFSA catalogues browser licence
-The EFSA catalogue browser is subjected to a software licence, which can be also visualized in the Tool interface. The licence can be visualized simply by clicking in the main menu _**About → About EFSA Catalogues Browser licence**_.
-
-![](images/licence.png)
-
+The EFSA catalogue browser is subjected to a software licence, which can be also visualised in the Tool interface. The licence can be visualized simply by clicking in the main menu **About → About EFSA Catalogues Browser licence**.
 
 ### View catalogue release notes
-Each catalogue version comes with new changes in the catalogue contents. The Catalogue Browser allows viewing the changes which were made between the second-last and the last catalogue version. In particular, it is sufficient to open the catalogue of interest and then to click in the main menu _**About → View catalogue release notes**_. A window will appear showing all the operations which were made on the catalogue. Moreover, a description and a note which summarize the changes are also displayed.
+Each catalogue version comes with new changes in the catalogue contents. The Catalogue browser allows viewing the changes, which were made between the second-last and the last catalogue version. In particular, it is sufficient to open the catalogue of interest and then to click in the main menu **About → View catalogue release notes**. A window will appear showing all the operations which were made on the catalogue. Moreover, a description and a note which summarise the changes are also displayed.
 
-![](images/catalogues-release-notes.png)
+### View Catalogue browser release notes
+In this window, accessible from **About → View EFSA browser release notes**, it is possible to check every time all the information regarding the current installed version of the Catalogue browser (i.e. new added features and resolved bugs).
 
 ## DCF Login
 See [DCF login](DCFLogin).
