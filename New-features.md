@@ -4,7 +4,7 @@
 
 ***
 
-### version 1.2.5 (BETA)
+### version 1.2.5
 * New fixed minimum size for the search panel in the main page
 * Added dynamic focus between the tree section and the search results, just move the mouse on the specific section and scroll
 * Added forced focus on the search field so to don't loose it when moving the mouse through the various sections
