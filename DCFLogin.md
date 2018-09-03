@@ -3,7 +3,7 @@
 # Log in to DCF
 The EFSA catalogue browser communicates directly with the Data Collection Framework (DCF) to work with the last catalogues releases. It is therefore, required to log in to the DCF with valid DCF credentials to download the catalogues.
 
-_If you do not have a DCF account reffer to this section [Login w/o DCF account]())._ 
+_If you do not have a DCF account reffer to this section [Login w/o DCF account](https://github.com/openefsa/catalogue-browser/wiki/Use-the-tool-without-DCF-account))._ 
 
 A login can be performed in the tool by clicking the DCF log in button in the main menu:
 
@@ -15,7 +15,7 @@ Once the button is pressed the following window will appear:
 
 Here, the DCF username and password should be inserted. The _**remember me**_ flag allows to store the credentials within the tool, in order to automatically perform the login each time the tool is launched (i.e. it avoids to retype the credentials). 
 
-**_However, be aware that this will store in the database of the tool your user name and password in plain text, exposing them to possible external malicious software_. Therefore, as specified in the [EFSA catalogues browser disclaimer](Disclaimer), EFSA _will not_ be responsible for related security issues.**
+**Please, be aware that this will store in the database of the tool your user name and password in plain text, exposing them to possible external malicious software. Therefore, as specified in the [EFSA catalogues browser disclaimer](Disclaimer), EFSA _will not_ be responsible for related security issues.**
 
 It is possible to log in by clicking the “_**Log in to dcf**_” button. You will be notified either if everything went well or if the credentials are wrong.
 
