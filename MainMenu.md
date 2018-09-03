@@ -43,15 +43,12 @@ The ‘File’ menu item is a graphical control element, which contains all the 
 ![](images/file.png)
 
 ### New local catalogue
-The EFSA catalogue browser allows you to create your own catalogue for personal uses. These catalogues are named _**local catalogues**_, and they can be created by clicking in the main menu _**File → New local catalogue**_. The following window will be opened asking to type the catalogue name needed for the new local catalogue:
+The EFSA Catalogue browser allows you to create your own catalogue for personal uses. These catalogues are named _local catalogues_, and they can be created by clicking in the main menu **File → New local catalogue**. The following window will be opened asking to type the catalogue name needed for the new local catalogue.
 
 ![](images/catalogues-new-local.png)
-
-Note that it is necessary to type at least three characters to create a valid catalogue name. It is also suggested to avoid spaces for simplicity (spaces will be replaced by underscores if they are inserted).
-
-Once the catalogue name is chosen, press the Ok button to create it. Now the new local catalogue will be available in the list of openable catalogues.
-
-At the beginning, a local catalogue is empty, that is, it has not any term and it has just the master hierarchy named with the local catalogue name which was typed before.
+ 
+Note that it is necessary to type at least three characters to create a valid catalogue name. It is also suggested to avoid spaces for simplicity (spaces will be replaced by underscores if they are inserted). Once the catalogue name is chosen, press the Ok button to create it. 
+The new local catalogue will subsequently be available in the list of openable catalogues. Before a specific catalogue has been downloaded, the local catalogue will contain the master hierarchy without any extended terms. 
 
 #### Important note
 Every catalogue must have a master hierarchy, which is, a hierarchy containing all the terms of the catalogue that are used by the other hierarchies. A hierarchy is considered as the master one if its code is equal to the catalogue code. For example, consider a catalogue with code MTX_TEST. In this case, the hierarchy with code MTX_TEST will be considered as the master hierarchy. Note that if the master hierarchy is not present, an error will be shown.
