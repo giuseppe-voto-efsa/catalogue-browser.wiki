@@ -175,7 +175,7 @@ These preferences are general preferences related to the current catalogue. Thes
 * **Enable business rules:** This value can be either set to TRUE or to FALSE. A FALSE value means that the business rules checks will be disabled in the Describe window. Domains which are related to consumption should set this value to TRUE, since these rules were created specifically for consumption data.
 
 ## Tools for MTX (FoodEx2 Matrix) catalogue
-The ‘Tools’ item provide additional functions when the MTX (FoodEx2 Matrix) catalogue is open in the browser.
+The ‘Tools’ item provide additional functions when the [MTX (FoodEx2 Matrix)](https://github.com/openefsa/catalogue-browser/wiki/CheckCatalogueUpdates) catalogue is open in the browser.
 Check the [Interpreting and Checking Tool Guide](https://github.com/openefsa/Interpreting-and-Checking-Tool/wiki) for more information.
 
 ![](images/tools_foodex1.png)
