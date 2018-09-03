@@ -13,7 +13,7 @@
 * [Main Panel](https://github.com/openefsa/catalogue-browser/wiki/MainPanel)
   * [Main Menu](https://github.com/openefsa/catalogue-browser/wiki/MainMenu)
   * [Search Panel](https://github.com/openefsa/catalogue-browser/wiki/SearchPanel)
-  * [Tree Panel](https://github.com/openefsa/catalogue-browser/wiki/TreePanel)
+  * [Tree Term Panel](https://github.com/openefsa/catalogue-browser/wiki/TreePanel)
   * [Term Information Panel](https://github.com/openefsa/catalogue-browser/wiki/TermInformationPanel)
 * [Describe Window](https://github.com/openefsa/catalogue-browser/wiki/DescribingTerms)
 * [Catalogue Updates](https://github.com/openefsa/catalogue-browser/wiki/CheckCatalogueUpdates)
