@@ -22,6 +22,9 @@ Summary of the contents:
 * [Tools](#tools)
   * [Import excel](#import-excel)
   * [Export excel](#export-excel)
+  * [Download and Install ICT](#download-and-install-ict)
+  * [Update ICT db](#update-ict-db)
+  * [Launch ICT](#launch-ict)
   * [Import pick-list](#import-pick-list)
   * [Favourite pick-list](#favourite-pick-list)
   * [Delete pick-list](#delete-pick-list)
@@ -145,6 +148,26 @@ It is possible to import a catalogue into the tool also through an .xlsx file. T
 Sometimes it is easier to perform general operations using an Excel worksheet, since it has some built-in functions. The EFSA catalogue browser provides a way to export an .xlsx version of a catalogue, if there is need to explore it using Excel. More precisely, open the catalogue to export and click in the main menu _**Tools → Export excel**_. An explorer window will appear, in order to select where to save the .xlsx file. A notification will appear as soon as the export process finishes.
 
 Note that it is possible to use the export .xlsx and import .xlsx together to easily modify the contents of a _**local catalogue**_.
+
+### Download and Install ICT
+This button (**visible only when the ICT's folders are not present inside the app's main folder**) , allows you to download and install the Interpreting and checking tool (ICT) inside the catalogue browser. 
+Be sure that you are properly connected to internet before installing the tool.
+After the download process, an extraction of the zip file will be performed followed with a setting up process which will move all the needed files in each proper folder. 
+Note that once the tool has been correctly installed the download and install button will be replaced with two more buttons under the tools drop-down list in the main menu (Update ICT db and Launch ICT).
+
+[Interpreting and Checking Tool Guide](https://github.com/openefsa/Interpreting-and-Checking-Tool/wiki)
+
+### Update ICT db
+This button (**visible only when the ICT tool is correctly installed**) , allows you to update the ICT’s database.
+This new feature (introduced in version 1.2.5 of the Catalogue browser) allows exporting the current opened version of the MTX catalogue in a customized mode for the interpreting tool. This will be exported as an .xlsx format file in which will reside all the information used by tool. 
+
+Note that the .xlsx file will be stored in the following path:
+* **../app/Interpreting_Tool/Foodex2.xlsx**
+
+### Launch ICT
+This button (**visible only when the ICT tool is correctly installed**), allows you to launch the Interpreting and checking tool directly from the Catalogue browser.
+Note that if the tool is open and the launch button is pressed then the excel file will be just refreshed since just one instance of the tool can exists per time.
+Before launching the tool, be sure that you have the latest database version or, in case you want to update it then close the tool, update the database and then reopen the tool.
 
 ### Import pick-list
 Once a pick-list is created (e.g. by saving as .CSV a spreadsheet with the appropriate structure and content), it is sufficient to click in the main menu _**Tools → Import pick-list**_. An explorer window will be opened, in order to select the .csv file to import.
