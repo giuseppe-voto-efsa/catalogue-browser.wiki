@@ -1,3 +1,5 @@
+![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
+
 * Ensure that your computer meets the requirements of the Catalogue browser program
 * Check the operating system architecture of your computer from the _control panel_. In the tab
 _System and security_ search for _System_ and click on it. A list of information will appear
