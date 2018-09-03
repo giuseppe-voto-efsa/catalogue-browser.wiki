@@ -24,15 +24,15 @@ Summary of the contents:
 * [Tools](#tools)
   * [Import excel](#import-excel)
   * [Export excel](#export-excel)
-  * _**Only for MTX(FoodEx2 Matrix) catalogue**_
-    * [Download and Install ICT](#download-and-install-ict)
-    * [Update ICT db](#update-ict-db)
-    * [Launch ICT](#launch-ict)
   * [Import pick-list](#import-pick-list)
   * [Favourite pick-list](#favourite-pick-list)
   * [Delete pick-list](#delete-pick-list)
   * [Search preferences](#search-preferences)
   * [Catalogue preferences](#catalogue-preferences)
+* [Tools for MTX(FoodEx2 Matrix) catalogue]()
+    * [Download and Install ICT](#download-and-install-ict)
+    * [Update ICT db](#update-ict-db)
+    * [Launch ICT](#launch-ict)
 * [About](#about)
   * [Apache derby notice](#apache-derby-notice)
   * [About EFSA catalogues browser licence](#about-efsa-catalogues-browser-licence)
@@ -148,28 +148,6 @@ Sometimes it is easier to perform general operations using an Excel worksheet, s
 
 _Please, note that it is possible to use the export ‘.xlsx’ and import ‘.xlsx’ together to easily modify the contents of a local catalogue._
 
-### Only for FoodEx2 Catalogue
-
-#### Download and Install ICT
-This button (**visible only when the ICT's folders are not present inside the app's main folder**) , allows you to download and install the Interpreting and checking tool (ICT) inside the catalogue browser. 
-Be sure that you are properly connected to internet before installing the tool.
-After the download process, an extraction of the zip file will be performed followed with a setting up process which will move all the needed files in each proper folder. 
-Note that once the tool has been correctly installed the download and install button will be replaced with two more buttons under the tools drop-down list in the main menu (Update ICT db and Launch ICT).
-
-[Interpreting and Checking Tool Guide](https://github.com/openefsa/Interpreting-and-Checking-Tool/wiki)
-
-#### Update ICT db
-This button (**visible only when the ICT tool is correctly installed**) , allows you to update the ICT’s database.
-This new feature (introduced in version 1.2.5 of the Catalogue browser) allows exporting the current opened version of the MTX catalogue in a customized mode for the interpreting tool. This will be exported as an .xlsx format file in which will reside all the information used by tool. 
-
-Note that the .xlsx file will be stored in the following path:
-* **../app/Interpreting_Tool/Foodex2.xlsx**
-
-#### Launch ICT
-This button (**visible only when the ICT tool is correctly installed**), allows you to launch the Interpreting and checking tool directly from the Catalogue browser.
-Note that if the tool is open and the launch button is pressed then the excel file will be just refreshed since just one instance of the tool can exists per time.
-Before launching the tool, be sure that you have the latest database version or, in case you want to update it then close the tool, update the database and then reopen the tool.
-
 ### Import pick-list
 Once a pick-list is created (e.g. by saving as .CSV a spreadsheet with the appropriate structure and content), it is sufficient to click in the main menu _**Tools → Import pick-list**_. An explorer window will be opened, in order to select the .csv file to import.
 
@@ -198,6 +176,29 @@ These preferences are general preferences related to the current catalogue. Thes
 
 * **Enable business rules**; preference allowed only for the MTX catalogue. This value can be either set to TRUE or to FALSE. A FALSE value means that the business rules checks will be disabled in the Describe Window. Domains which are related to consumption should set this value to TRUE, since these rules were created specifically for consumption data.
 
+
+## Tools for MTX (FoodEx2 Matrix) catalogue
+The ‘Tools’ item provide additional functions when the MTX (FoodEx2 Matrix) catalogue is open in the browser.
+
+### Download and Install ICT
+This button (**visible only when the ICT's folders are not present inside the app's main folder**) , allows you to download and install the Interpreting and checking tool (ICT) inside the catalogue browser. 
+Be sure that you are properly connected to internet before installing the tool.
+After the download process, an extraction of the zip file will be performed followed with a setting up process which will move all the needed files in each proper folder. 
+Note that once the tool has been correctly installed the download and install button will be replaced with two more buttons under the tools drop-down list in the main menu (Update ICT db and Launch ICT).
+
+[Interpreting and Checking Tool Guide](https://github.com/openefsa/Interpreting-and-Checking-Tool/wiki)
+
+### Update ICT db
+This button (**visible only when the ICT tool is correctly installed**) , allows you to update the ICT’s database.
+This new feature (introduced in version 1.2.5 of the Catalogue browser) allows exporting the current opened version of the MTX catalogue in a customized mode for the interpreting tool. This will be exported as an .xlsx format file in which will reside all the information used by tool. 
+
+Note that the .xlsx file will be stored in the following path:
+* **../app/Interpreting_Tool/Foodex2.xlsx**
+
+### Launch ICT
+This button (**visible only when the ICT tool is correctly installed**), allows you to launch the Interpreting and checking tool directly from the Catalogue browser.
+Note that if the tool is open and the launch button is pressed then the excel file will be just refreshed since just one instance of the tool can exists per time.
+Before launching the tool, be sure that you have the latest database version or, in case you want to update it then close the tool, update the database and then reopen the tool.
 
 ## About
 
