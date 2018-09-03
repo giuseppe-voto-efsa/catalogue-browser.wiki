@@ -3,7 +3,7 @@
 ## Installation process for external EFSA's users
 1. Create a local folder to store the EFSA catalogues browser. For example you can create a _**C:\EFSA**_ folder.
 
-![](images/install1.png)
+![](images/install1.PNG)
 
 2. Download the installer by selecting the appropriate version for your operating system. Check whether your computer is running a 32-bit OS or 64-bit by following the [guide from Microsoft](https://support.microsoft.com/en-us/help/827218/how-to-determine-whether-a-computer-is-running-a-32-bit-version-or-64):
    * [Catalogue browser 64bit](https://github.com/openefsa/catalogue-browser/releases/download/1.2.5/EFSA-catalogues-browser-installer-win-64bit.zip)
@@ -18,11 +18,17 @@
    * 2 folders named _**config**_ and _**jre1.8.0.111**_ (_**jre1.8.0.152**_ if you installed the 32-bit version)
    * 1 executable file _**launcher**_ (or _**launcher.exe**_).
 
-![](images/install2.png)
+![](images/install2.PNG)
 
 5. Double click on the 'launcher.exe' file to start the installation. This will automatically check on GitHub the latest available release of the EFSA catalogues browser and will download it into your local machine, hence make sure to have an available internet connection before launching the application. Once complete, the program will automatically open (allow up to 5 minutes for this depending on the operating system). The main page will look as following:
 
-![](images/install3.png)
+![](images/install3.PNG)
+
+6. If the following error message appears after launching the application then you do not have
+admin rights to your computer. You can either try to install the software in the D drive as
+explained in the following section [Installation process for internal EFSA's users](https://github.com/openefsa/catalogue-browser/wiki/Internal-EFSA's-users), or refer to the Information Technology (IT) colleagues in your organisation.
+
+![](images/install4.png)
 
 _**If a connection error occurs even when you are connected to internet**_ (as an example you are able to use an internet browser such as Internet Explorer, Firefox or Chrome, but you get a connection error when you run the launcher), please modify the proxy configuration, as described [here](ProxyConfiguration).
 
