@@ -15,4 +15,4 @@ application (Login and first interaction).
 
 ![](images/fi1.png)
 
-In the opposite case, please, follow the instruction provided by the section [Proxy configuration]().
+In the opposite case, please, follow the instruction provided by the section [Proxy Configuration](https://github.com/openefsa/catalogue-browser/wiki/ProxyConfiguration).
