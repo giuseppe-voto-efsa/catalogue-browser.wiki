@@ -1,6 +1,8 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 # Main menu
 
+The main menu consists of a composite list of drop-down buttons that allow you to interact with the most important components of the system. These buttons are accessible from the majority of windows, excluding windows that display errors and require input from the user.
+
 ![](images/main_menu.png)
 
 Summary of the contents:
