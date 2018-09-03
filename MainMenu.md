@@ -95,28 +95,28 @@ A data collection configuration (DCC) is a list of tables (fact tables) which co
 
 The EFSA catalogue browser allows downloading the configurations of the data collections the user is interested in, in order to directly visualise them into the tool. Moreover, the tool automatically detects all the catalogues involved in the chosen data collection, and downloads them into the user's computer.
 
-A data collection configuration can be downloaded by clicking in the main menu **File → Download DC**. In particular, the example bellow display all the data collections which are available for the user DCF account:
+A data collection configuration can be downloaded by clicking in the main menu **File → Download DC**. The example bellow display all the data collections which are available for the specific DCF account:
 
 ![](images/dcc-download.png)
 
-It is possible to download the selected data collection by pressing the 'Download' button. As described above, the tool will also download the catalogues involved in the selected data collection. To keep the user updated on the download progress, a window with the download progress will appear .
+It is possible to download the selected data collection by pressing the 'Download' button. As described above, the tool will also download the catalogues involved in the selected data collection. To keep the user updated on the download progress, a window with the download progress will appear.
 
 ![](images/dcc-progress.png)
 
 _Note that if the download process is not finished, then no action can be performed in the Tool._
 
 ### Close catalogue
-Closing a catalogue means to unload all its data from the tool user interface. A catalogue can be closed simply by clicking _**File → Close catalogue**_.
+Closing a catalogue means to unload all its data from the tool user interface. A catalogue can be closed simply by clicking **File → Close catalogue**.
 
 ### Delete catalogue
-A catalogue can be deleted by clicking in the main menu _**File → Delete catalogue**_. The following window will appear, in order to select a subset of catalogues you want to delete.
+A catalogue can be deleted by clicking in the main menu **File → Delete catalogue**. A window listing all download catalogues will appear, in order to select a subset of catalogues you want to delete .
 
 ![](images/catalogues-delete.png)
 
-Note that it is allowed to delete catalogues only if no catalogue is opened. If a catalogue is opened, then it is necessary to close it before making deletions.
+_Note that it is allowed to delete catalogues only if no catalogue is opened. If a catalogue is opened, then it is necessary to close it before making deletions._
 
 ### Exit
-Exit the application.
+In order to exit the application, click in the main menu **File → Exit**.
 
 
 ## View
