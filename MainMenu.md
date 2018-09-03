@@ -54,7 +54,6 @@ The new local catalogue will subsequently be available in the list of openable c
 Every catalogue must have a master hierarchy, which is, a hierarchy containing all the terms of the catalogue that are used by the other hierarchies. A hierarchy is considered as the master one if its code is equal to the catalogue code. For example, consider a catalogue with code MTX_TEST. In this case, the hierarchy with code MTX_TEST will be considered as the master hierarchy. Note that if the master hierarchy is not present, an error will be shown.
 
 ### Open catalogue
-
 Opening a catalogue related to loading data into the tool user interface, in order to browse it using the tool functions. You can open a catalogue by clicking **File → Open catalogue**. 
 
 ![](images/catalogues-open.png)
@@ -74,11 +73,11 @@ In this window it is possible to directly open the catalogue and the hierarchy r
 
 ![](images/dcc-open-catalogue.png)
 
-
 ### Import catalogue
-This method allows importing into the tool an EFSA catalogue without having DCF credentials. _**Note that this function should be used only by users who do not have a DCF account!**_
-
-In particular, you must have an .ecf file in your machine, which is a particular file released by EFSA. This file is actually a catalogue in a special format, which can be imported into the tool by clicking in the main menu _**File → Import catalogue**_. This opens an explorer window, which allows you to select the .ecf file you want to import. At the end of the process a notification will be shown.
+This command allows you to import an EFSA catalogue into the software when you do not have a DCF account. 
+In particular, you must have an .ecf file on your computer. This is a customised file released exclusively by EFSA and contains a catalogue in a special format, which can be imported into the tool by clicking from the main menu File → Import Catalogue . 
+A browsing window opens allowing you to select the .ecf file you want to import. A notification will be displayed when the process is successfully completed. 
+Currently, the FoodEx2 catalogue is the only catalogue available in .ecf form. This can be downloaded from the following page: https://github.com/openefsa/catalogue-browser/wiki/Use-the-tool-without-DCF-account.
 
 Note that before importing a new catalogue it necessary to close the current catalogue.
 
