@@ -4,6 +4,7 @@
 * [Requirements](https://github.com/openefsa/catalogue-browser/wiki/Requirements)
 * [General Tips](https://github.com/openefsa/catalogue-browser/wiki/General-Tips)
 * [Installation](https://github.com/openefsa/catalogue-browser/wiki/Installation)
+* [First Installation]()
   * [Proxy Configuration](https://github.com/openefsa/catalogue-browser/wiki/ProxyConfiguration)
   * [Login w/ DCF Account](https://github.com/openefsa/catalogue-browser/wiki/DCFLogin)
   * [Login w/o DCF Account](https://github.com/openefsa/catalogue-browser/wiki/Use-the-tool-without-DCF-account)
