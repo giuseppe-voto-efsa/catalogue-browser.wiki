@@ -2,6 +2,8 @@
 
 ## Installation process for external EFSA's users
 1. Create a local folder to store the EFSA catalogues browser. For example you can create a _**C:\EFSA**_ folder.
+![](images/install1.png)
+
 2. Download the installer by selecting the appropriate version for your operating system. Check whether your computer is running a 32-bit OS or 64-bit by following the [guide from Microsoft](https://support.microsoft.com/en-us/help/827218/how-to-determine-whether-a-computer-is-running-a-32-bit-version-or-64):
    * [Catalogue browser 64bit](https://github.com/openefsa/catalogue-browser/releases/download/1.2.5/EFSA-catalogues-browser-installer-win-64bit.zip)
    * [Catalogue browser 32bit](https://github.com/openefsa/catalogue-browser/releases/download/1.2.5/EFSA-catalogues-browser-installer-win-32bit.zip)
