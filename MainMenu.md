@@ -24,7 +24,7 @@ Summary of the contents:
 * [Tools](#tools)
   * [Import excel](#import-excel)
   * [Export excel](#export-excel)
-  * [_Only for MTX(FoodEx2 Matrix) catalogue_](#only-for-foodEx2-catalogue)
+  * _**Only for MTX(FoodEx2 Matrix) catalogue**_
     * [Download and Install ICT](#download-and-install-ict)
     * [Update ICT db](#update-ict-db)
     * [Launch ICT](#launch-ict)
