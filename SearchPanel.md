@@ -20,6 +20,11 @@ The search results will be listed in the table below the search panel. If a term
 
 ![](images/search3.png)
 
+## Search Preferences
+The Catalogue browser provides the user with a way to customise the search results. More precisely, you can choose which type of terms should be included in the results, and which fields of the terms have to be taken into consideration while searching keywords inside the terms. For example, you can choose to display only results for raw primary commodities terms, and to search keywords only in a subset of additional fields of the term, as scientific names. You can access the search preferences through the main menu **Tools → Search Preferences**. You can choose which type of terms to visualise in the search results (Filter by type of term) and which additional fields should be analysed in the search (Search also in implicit attributes). Please, note that these are general search options; therefore, they will be used in each search panel of the Catalogue browser (except while searching picklists and recently described terms).
+
+![](images/search_opt.png)
+
 ## Search example of usage
 
 * Example of **Exact Match** search using “kiwi” and “frui” as search keywords. The tool retrieves all the terms which contain in full “kiwi” and “frui”. This means that searching “kiwi ruit” (f is missing) will not find the term called “kiwi fruits”. 
