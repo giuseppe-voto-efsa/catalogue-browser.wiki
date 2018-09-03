@@ -120,6 +120,8 @@ In order to exit the application, click in the main menu **File → Exit**.
 
 
 ## View
+The ‘View’ item contains all the commands relating to how the items inside the tree should be displayed.
+![](images/view.png)
 
 ### Expand node
 Expand a node of the tree, that is, all the terms that are under the selected term in the tree will be opened.
