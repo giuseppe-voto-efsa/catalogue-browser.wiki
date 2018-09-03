@@ -140,12 +140,12 @@ The ‘Tools’ item handles all the commands regarding import/export excel file
 ![](images/tools.png)
 
 ### Import Excel
-It is possible to import a catalogue into the tool also through an .xlsx file. The use of this method is not supervised by EFSA; therefore it should be used only by expert users. In particular, this import method works only with local catalogues. To import an .xlsx file, open a local catalogue and click in the main menu _**Tools → Import excel**_. An explorer window will appear, in order to select the .xlsx file to import. A notification will be shown as the import process finishes.
+It is possible to import a catalogue into the tool also through an .xlsx file. The use of this method is not supervised by EFSA; therefore, it should be used only by expert users. In particular, this import method works only with local catalogues. To import an ‘.xlsx’ file, open a local catalogue and click in the main menu **Tools → Import excel**. An explorer window will appear, in order to select the ‘.xlsx’ file to import. A notification will be shown as the import process finishes.
 
 ### Export Excel
-Sometimes it is easier to perform general operations using an Excel worksheet, since it has some built-in functions. The EFSA catalogue browser provides a way to export an .xlsx version of a catalogue, if there is need to explore it using Excel. More precisely, open the catalogue to export and click in the main menu _**Tools → Export excel**_. An explorer window will appear, in order to select where to save the .xlsx file. A notification will appear as soon as the export process finishes.
+Sometimes it is easier to perform general operations using an Excel worksheet, since it has some built-in functions. The EFSA Catalogue browser provides a way to export an ‘.xlsx’ version of a catalogue, if there is need to explore it using Excel. More precisely, open the catalogue to export and click in the main menu **Tools → Export excel**. An explorer window will appear, in order to select where to save the ‘.xlsx’ file. A notification will appear as soon as the export process finishes.
 
-Note that it is possible to use the export .xlsx and import .xlsx together to easily modify the contents of a _**local catalogue**_.
+_Please, note that it is possible to use the export ‘.xlsx’ and import ‘.xlsx’ together to easily modify the contents of a local catalogue._
 
 ### Download and Install ICT
 This button (**visible only when the ICT's folders are not present inside the app's main folder**) , allows you to download and install the Interpreting and checking tool (ICT) inside the catalogue browser. 
