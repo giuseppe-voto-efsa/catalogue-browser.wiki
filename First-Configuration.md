@@ -1,3 +1,5 @@
+![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
+
 Once the Catalogue browser software is installed, it is essential to ensure that the network proxy is
 correctly configured in order to allow the application to interface with the various databases provided
 by EFSA.
