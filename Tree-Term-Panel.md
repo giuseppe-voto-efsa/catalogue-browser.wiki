@@ -26,7 +26,7 @@ If the opened catalogue contains facets terms, then these additional functions a
 
 * **Copy term full code and name**; copy the term full code (i.e. the code also includes the implicit facets codes) and its name (tab-separated) in the clipboard
 
-* **Describe**; describe a term by adding facets to it by clicking the “Describe” button (see [Describing terms](DescribingTerms#description-starting-from-base-term));
+* **Describe**; describe a term by adding facets to it by clicking the “Describe” button (see [Describing terms](Describe-Window#description-starting-from-base-term));
 
 * **Recently described terms**; open the recently described terms window (see [Describing terms](DescribingTerms#description-starting-from-a-recently-created-code));
 
