@@ -14,3 +14,5 @@ inform you that the connection is successfully enabled. In this case you are rea
 application (Login and first interaction).
 
 ![](images/fi1.png)
+
+In the opposite case, please, follow the instruction provided by the section [Proxy configuration]().
