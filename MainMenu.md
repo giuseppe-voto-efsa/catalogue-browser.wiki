@@ -32,7 +32,7 @@ Summary of the contents:
   * [Search preferences](#search-preferences)
   * [Catalogue preferences](#catalogue-preferences)
 
-* [Tools for MTX(FoodEx2 Matrix) catalogue](#tools-for-mtx(foodex2-matrix)-catalogue)
+* [Additional tools for MTX catalogue](#additional-tools-for-mtx-catalogue)
   * [Download and Install ICT](#download-and-install-ict)
   * [Update ICT db](#update-ict-db)
   * [Launch ICT](#launch-ict)
@@ -174,7 +174,7 @@ These preferences are general preferences related to the current catalogue. Thes
 * **Max recent terms:** the maximum number of recently described terms recorded by the tool. This preference is ignored if the catalogue does not support implicit facets
 * **Enable business rules:** This value can be either set to TRUE or to FALSE. A FALSE value means that the business rules checks will be disabled in the Describe window. Domains which are related to consumption should set this value to TRUE, since these rules were created specifically for consumption data.
 
-## Tools for MTX (FoodEx2 Matrix) catalogue
+## Additional tools for MTX catalogue
 The ‘Tools’ item provide additional functions when the [MTX (FoodEx2 Matrix)](https://github.com/openefsa/catalogue-browser/wiki/CheckCatalogueUpdates) catalogue is open in the browser.
 Check the [Interpreting and Checking Tool Guide](https://github.com/openefsa/Interpreting-and-Checking-Tool/wiki) for more information.
 
