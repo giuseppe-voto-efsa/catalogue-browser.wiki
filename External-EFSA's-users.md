@@ -25,7 +25,7 @@ If you can see the main page correctly without having received any error, then c
 admin rights to your computer. You can either try to install the software in the D drive as
 explained in the following section [Installation process for internal EFSA's users](https://github.com/openefsa/catalogue-browser/wiki/Internal-EFSA's-users), or refer to the Information Technology (IT) colleagues in your organisation.
 
-![](images/install4.png)
+   ![](images/install4.png)
 
 _**If a connection error occurs even when you are connected to internet**_ (as an example you are able to use an internet browser such as Internet Explorer, Firefox or Chrome, but you get a connection error when you run the launcher), please modify the proxy configuration, as described [here](ProxyConfiguration).
 
