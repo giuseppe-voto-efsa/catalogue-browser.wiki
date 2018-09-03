@@ -1,6 +1,6 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
-# EFSA Catalogues browser
-The Catalogue browser is a Java® based application developed with the ECLIPSE® environment,
+
+The EFSA's Catalogue browser is a Java® based application developed with the ECLIPSE® environment,
 which allows the browsing, analysis and maintenance of EFSA’s catalogues. It is directly connected
 with the Data Collection Framework, a platform through which data are submitted to EFSA. It consists
 of a number of catalogues, in which individual entries are aggregated within a hierarchical parentchild
