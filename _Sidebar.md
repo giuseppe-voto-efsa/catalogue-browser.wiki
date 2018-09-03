@@ -6,7 +6,7 @@
 * [Installation](https://github.com/openefsa/catalogue-browser/wiki/Installation)
   * [External EFSA's users](https://github.com/openefsa/catalogue-browser/wiki/External-EFSA's-users)
   * [Internal EFSA's users](https://github.com/openefsa/catalogue-browser/wiki/Internal-EFSA's-users)
-* [First Installation]()
+* [First Configuration](https://github.com/openefsa/catalogue-browser/wiki/First-Configuration)
   * [Proxy Configuration](https://github.com/openefsa/catalogue-browser/wiki/ProxyConfiguration)
   * [Login w/ DCF Account](https://github.com/openefsa/catalogue-browser/wiki/DCFLogin)
   * [Login w/o DCF Account](https://github.com/openefsa/catalogue-browser/wiki/Use-the-tool-without-DCF-account)
