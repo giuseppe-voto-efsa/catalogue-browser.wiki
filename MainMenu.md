@@ -24,7 +24,7 @@ Summary of the contents:
 * [Tools](#tools)
   * [Import excel](#import-excel)
   * [Export excel](#export-excel)
-  * [_Only for MTX(FoodEx2 Matrix) catalogue_](#only-for-mtx(FoodEx2-Matrix)-catalogue)
+  * [_Only for MTX(FoodEx2 Matrix) catalogue_](#only-for-foodEx2-catalogue)
     * [Download and Install ICT](#download-and-install-ict)
     * [Update ICT db](#update-ict-db)
     * [Launch ICT](#launch-ict)
@@ -148,7 +148,7 @@ Sometimes it is easier to perform general operations using an Excel worksheet, s
 
 _Please, note that it is possible to use the export ‘.xlsx’ and import ‘.xlsx’ together to easily modify the contents of a local catalogue._
 
-### Only for MTX(FoodEx2 Matrix) catalogue
+### Only for FoodEx2 Catalogue
 
 #### Download and Install ICT
 This button (**visible only when the ICT's folders are not present inside the app's main folder**) , allows you to download and install the Interpreting and checking tool (ICT) inside the catalogue browser. 
