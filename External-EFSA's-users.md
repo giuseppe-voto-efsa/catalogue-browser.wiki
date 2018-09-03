@@ -20,9 +20,11 @@
 
 ![](images/install2.PNG)
 
-5. Double click on the 'launcher.exe' file to start the installation. This will automatically check on GitHub the latest available release of the EFSA catalogues browser and will download it into your local machine, hence make sure to have an available internet connection before launching the application. Once complete, the program will automatically open (allow up to 5 minutes for this depending on the operating system). The main page will look as following:
+5. Double click on the 'launcher.exe' file to start the installation. This will automatically check on GitHub the latest available release of the EFSA catalogues browser and will download it into your local machine, hence make sure to have an available internet connection before launching the application. Once complete, the program will automatically open (allow up to 5 minutes for this depending on the operating system) the main page will look as following:
 
 ![](images/install3.PNG)
+
+If you can see the main page correctly without having received any error, then continue the guide with the [first software configuration]().
 
 6. If the following error message appears after launching the application then you do not have
 admin rights to your computer. You can either try to install the software in the D drive as
