@@ -12,10 +12,10 @@ On the left of the window all the facets for the described term are listed group
 
 In the above figure, Andigena was chosen as base term and the Slicing process facet was added. Moreover, the software provides also an interpreted version of the full encoding. Please, note that if ‘copy implicit facets’ preference is set to TRUE (in the ‘user preferences’ entry of the menu ‘Tools’), the full code and the interpreted code would include the implicit facets codes as well. 
 
-### Business rules for FoodEx2 catalogue
+## Business rules for FoodEx2 catalogue
 The software communicates with the user through two graphical elements of the describe window. In particular, the window includes a ‘semaphore’, which is a canvas highlighting through its colour the eventual presence of potential errors and their severity (Overall warning level). Moreover, a log console (Message Log) shows messages explaining the possible issues encountered during the encoding until now. These messages usually suggest checking the attributed facets. Green messages and semaphores say that no known potential mistake was identified. Yellow and red colours instead, warn that a low level and a high level warning were raised respectively. In both cases, the user should check accurately the possible errors following the messages of the log console.
 
-### Adding new facets
+## Adding new facets
 New facet descriptors can be added to the base term simply right clicking on a facet group, and then clicking the ‘Add’ menu item in the contextual menu.
 
 ![](images/describe-add.png)
@@ -45,7 +45,7 @@ The window shows a list of the terms which were recently described with their fu
 
 Similarly to what explained before, sometimes several terms could be repeatedly encoded with the same or slightly different codes. In particular, each domain owns many complex terms, which are commonly used; therefore, it is convenient to allow personalised coding lists to help encoding common terms for a specific domain, and to standardise the encoding itself. The concept of ‘pick-list’ is applicable in this case. This is a CSV file semicolon-separated, that may contain several complex terms, which are common in a particular domain. These terms were already described; therefore they can be loaded (in analogy to the recently described terms) into the describe window to easily use the standard encoding or modifying it. To understand how to import and set your pick-lists refer to section [Import pick-list](MainMenu#import-pick-list).
 
-### Creating my own pick-list
+## Creating my own pick-list
 A pick-list is a CSV semi-colon separated file; therefore, it can be generated and easily edited by using a spreadsheet. In this section, it is explained how to create a correct pick-list by filling the right data into the right column of the CSV file. A pick-list contains three mandatory columns: 
 * **Level:** this is an integer, which can take any value greater or equal than 1. This column is used for visualisation purposes only. In fact, its value means ‘how much should this term be indented in the pick-list?’ This feature is useful to distinguish groups of terms with a sort of hierarchy. The default value is 1, which means no indentation.
 * **Pick-list elements:** this is the name, which will be visualised in the Pick-list window to identify the term. This name is not only used for visualisation purposes, since the search inside the Pick-list window uses only this name as search field. Therefore, it could be useful to insert in the name keywords or codes which discriminate the terms, in order to be able to find what you need simply using the search bar function.
