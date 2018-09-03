@@ -4,7 +4,7 @@
 * [Requirements](https://github.com/openefsa/catalogue-browser/wiki/Requirements)
 * [General Tips](https://github.com/openefsa/catalogue-browser/wiki/General-Tips)
 * [Installation](https://github.com/openefsa/catalogue-browser/wiki/Installation)
-  * [External EFSA's users]()
+  * [External EFSA's users](https://github.com/openefsa/catalogue-browser/wiki/Installation---External-EFSA's-users)
   * [Internal EFSA's users]()
 * [First Installation]()
   * [Proxy Configuration](https://github.com/openefsa/catalogue-browser/wiki/ProxyConfiguration)
