@@ -30,3 +30,11 @@ The very first time, it is necessary to configure the proxy by modifying the .xm
 In particular, this reflects the logic explained in the previous sections. For example, it is possible to set the proxy to manual setting in order to manually put the address and port of the proxy.
 
 Once the configuration is completed, press first _**Test connection**_ to check if the application is able to connect or not and then _**Save**_ to save the configuration.
+
+
+<p align="right">
+   <a href="DCFLogin">Next</a>
+</p>
+<p align="right">
+   <a href="First-Configuration">Previous</a>
+</p>
