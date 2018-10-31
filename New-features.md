@@ -41,3 +41,11 @@
 _Note that in some particular windows the user is not able to surf the main one._
 * New back and forward buttons (**removed**)
 * New goto voice from the term information panel (**removed**)
+
+
+<p align="right">
+   <a href="FAQ">Next</a>
+</p>
+<p align="right">
+   <a href="CheckCatalogueUpdates">Previous</a>
+</p>
