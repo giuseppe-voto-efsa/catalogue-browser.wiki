@@ -38,3 +38,11 @@ The Catalogue browser provides the user with a way to customise the search resul
 * Example of **All Words** search with “kiwi” and “frui” as search keywords. The Tool retrieves all the terms which contain both the keywords. Practically, this search method relaxes the constraint imposed by the Exact Match method.
 
   ![](images/search-all.png)
+
+
+<p align="right">
+   <a href="Tree-Term-Panel">Next</a>
+</p>
+<p align="right">
+   <a href="MainMenu">Previous</a>
+</p>
