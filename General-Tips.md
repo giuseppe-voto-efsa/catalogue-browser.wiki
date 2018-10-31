@@ -13,3 +13,11 @@ new features which will improve the software
 * The software may require a large amount of memory, particularly when downloading sizeable
 databases (>1GB of RAM), therefore, please ensure that you have sufficient capacity before
 downloading the Catalogue browser. 
+
+
+<p align="right">
+   <a href="Installation">Next</a>
+</p>
+<p align="right">
+   <a href="Requirements">Previous</a>
+</p>
