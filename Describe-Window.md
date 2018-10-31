@@ -6,7 +6,7 @@ The describe feature is the most important function of the program as it allows 
 To be able to describe a term, go to the main page and referring to the tree structure, select the term you want to add facets to. In order to open the describe window, double-click directly on the term or right-click on it and then select the Describe item. Once the describe window is open the first thing that will be automatically done by the software is to load the term you have just selected and treat it as a base term of the whole code. 
 On the left of the window all the facets for the described term are listed grouped by their type (the implicit facets were automatically added by the Tool), while on the upper right the codes related to the described term are shown. In particular, the full code of the term is displayed, which is generated starting by the base term code, concatenated with the explicit facets codes with the following syntax:
 
-**_BaseTermCode#FacetHeader1.FacetCode1$FacetHeader2.FacetCode2$..._**
+> **_BaseTermCode#FacetHeader1.FacetCode1$FacetHeader2.FacetCode2$..._**
 
 ![](images/describe.png)
 
