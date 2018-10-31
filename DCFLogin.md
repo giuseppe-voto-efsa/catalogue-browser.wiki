@@ -26,5 +26,5 @@ Once logged in, it is possible to download the EFSA catalogues and data collecti
    <a href="Use-the-tool-without-DCF-account">Next</a>
 </p>
 <p align="right">
-   <a href="DCFLogin">Previous</a>
+   <a href="ProxyConfiguration">Previous</a>
 </p>
