@@ -213,3 +213,10 @@ In this window, accessible from **About → View EFSA browser release notes**, i
 ## DCF Login
 See [DCF login](DCFLogin).
 
+
+<p align="right">
+   <a href="SearchPanel">Next</a>
+</p>
+<p align="right">
+   <a href="MainPanel">Previous</a>
+</p>
