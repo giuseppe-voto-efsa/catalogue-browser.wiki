@@ -12,3 +12,11 @@ _Please, Note that **you need to be logged in to DCF** in order to get these not
 The ability to capture all the useful details of food groups in exposure assessments by EFSA is a crucial requirement for the process of risk assessment. For this reason, a food and feed classification and description system named FoodEx2 was launched by EFSA in 2011(EFSA, 2011) and further revised in 2015 (EFSA, 2015). The system was built in order to support several food safety-related activities. In particular,  it  has  been  developed  to  provide  a detailed tool for performing exposure assessment from food and feed and to collect the data needed to this purpose. Additionally, the classification is suitable to collect data in domains like Pesticide residues, Zoonoses, residues of Veterinary medicinal products, potentially hazardous botanicals. The catalogue containing the FoodEx2 classification is called MTX (FoodEx2 Matrix) catalogue and is hosted by the EFSA Catalogue browser.
 
 _Please note that it is possible to download the latest MTX(FoodEx2 Matrix) catalogue in .ecf form in the [Login w/o DCF Account](https://github.com/openefsa/catalogue-browser/wiki/Use-the-tool-without-DCF-account) section._
+
+
+<p align="right">
+   <a href="New-features">Next</a>
+</p>
+<p align="right">
+   <a href="Describe-Window">Previous</a>
+</p>
