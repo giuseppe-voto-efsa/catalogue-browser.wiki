@@ -16,3 +16,11 @@ inform you that the connection is successfully enabled.
 
 In this case you are ready to login in the
 application [Login w/ DCF account](https://github.com/openefsa/catalogue-browser/wiki/DCFLogin) otherwise  please, follow the instruction provided by the section [Proxy Configuration](https://github.com/openefsa/catalogue-browser/wiki/ProxyConfiguration).
+
+
+<p align="right">
+   <a href="ProxyConfiguration">Next</a>
+</p>
+<p align="right">
+   <a href="Installation">Previous</a>
+</p>
