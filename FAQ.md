@@ -13,3 +13,8 @@ Probably there is a proxy issue. Check [this](ProxyConfiguration) to fix it.
 
 ### Why the application does not start?
 Make sure you have the correct version of the application according to your machine architecture. In particular, download the 32 bit version if your PC is 32 bit, otherwise download the 64 bit version.
+
+
+<p align="right">
+   <a href="New-features">Previous</a>
+</p>
