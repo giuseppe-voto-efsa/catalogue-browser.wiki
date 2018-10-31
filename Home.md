@@ -13,5 +13,5 @@ Additional information related to catalogues and DCF can be found in the [Guidan
 
 
 <p align="right">
-   <a href="Help">Next</a>
+   <a href="Disclaimer">Next</a>
 </p>
