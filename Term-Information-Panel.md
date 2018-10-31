@@ -37,3 +37,11 @@ The Reportability tab represents the parent-child relationship between a parent 
 * **Order among siblings:** this is an integer number which defines, given a parent term, the order of its children. In particular, in this table it is shown the order of the child term under the parent term in the related.
 
 ![](images/term-reportability.png)
+
+
+<p align="right">
+   <a href="Describe-Window">Next</a>
+</p>
+<p align="right">
+   <a href="Tree-Term-Panel">Previous</a>
+</p>
