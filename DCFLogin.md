@@ -20,3 +20,11 @@ Here, the DCF username and password should be inserted. The _**remember me**_ fl
 It is possible to log in by clicking the “_**Log in to dcf**_” button. You will be notified either if everything went well or if the credentials are wrong.
 
 Once logged in, it is possible to download the EFSA catalogues and data collection configurations.
+
+
+<p align="right">
+   <a href="Use-the-tool-without-DCF-account">Next</a>
+</p>
+<p align="right">
+   <a href="DCFLogin">Previous</a>
+</p>
