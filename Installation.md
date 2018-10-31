@@ -4,3 +4,8 @@ The process of installing the EFSA's Catalogue browser has been further simplifi
 * Follow this installation process if you are an **external EFSA's user** (https://github.com/openefsa/catalogue-browser/wiki/External-EFSA's-users)
 * Follow this installation process if you are an **internal EFSA's user**
 (https://github.com/openefsa/catalogue-browser/wiki/Internal-EFSA's-users)
+
+
+<p align="right">
+   <a href="General-Tips">Previous</a>
+</p>
