@@ -6,7 +6,7 @@ If you do not have a DCF account, it is not possible to download the last versio
 The procedure to import an ‘.ecf’ file is described in section [Import catalogue](MainMenu#import-catalogue).
 
 Currently, the FoodEx2 catalogue is the only catalogue available in .ecf form. This can be downloaded from the following link:
-* [MTX 10.0](https://github.com/openefsa/EFSA-catalogues/releases/download/MTX-10.0/MTX_FULL_10_0.ecf) [07/02/2019]
+* [MTX FoodEx 2 v.10.0](https://github.com/openefsa/EFSA-catalogues/releases/download/MTX-10.0/MTX_FULL_10_0.ecf) [07/02/2019]
 
 
 <p align="right">
