@@ -1,6 +1,6 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
-## For Windows 10 users
+## For Windows 10
 Please note that if you are a user who has received the Windows 10 upgrade then, you can install the Catalogue browser directly from the Software Center.
 
 **Work in progress, the page is under development.**
