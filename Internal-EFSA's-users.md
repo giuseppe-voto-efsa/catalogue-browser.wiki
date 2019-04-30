@@ -7,7 +7,7 @@ Please note that if you are an internal EFSA user who has received the Windows 1
 
    ![Start](images/start.PNG)
 
-2. Now that the Software Centre is open, search for the "Catalog browser" and select it
+2. Now that the Software Centre is open, search for the "Catalogue browser" and select it
 
    ![Software Center](images/software%20center.PNG)
 
@@ -15,14 +15,14 @@ Please note that if you are an internal EFSA user who has received the Windows 1
 
    ![Install](images/install.PNG)
 
-_Please note that the Software Center will automatically create a shortcut of the Catalogue brower in the Desktop once the installation is complete._
+_Please note that the Software Center will automatically create a shortcut of the Catalogue browser in the Desktop once the installation is complete._
 
 In addition, note that the root folder that contains the files used by the tool are located in the following path: **C:\Users\your_username\AppData\Local\EFSA_Catalogue_browser_x64**. 
 
 If the AppData folder is not visible then follow the instructions described in this [link](https://support.microsoft.com/en-za/help/4028316/windows-view-hidden-files-and-folders-in-windows-10).
 
 ## For EFSA Users Using Windows 7 (or lower)
-1. Create a local folder to store the EFSA catalogues browser into the _D:\PortableApps_ folder so to avoid issues with the antivirus. For example you can create a _**D:\PortableApps\EFSA**_ folder.
+1. Create a local folder to store the EFSA Catalogue browser into the _D:\PortableApps_ folder so to avoid issues with the antivirus. For example you can create a _**D:\PortableApps\EFSA**_ folder.
 
    ![](images/install5.png)
 
@@ -41,7 +41,7 @@ If the AppData folder is not visible then follow the instructions described in t
 
    ![](images/install6.png)
 
-5. Double click on the 'launcher.exe' file to start the installation. This will automatically check on GitHub the latest available release of the EFSA catalogues browser and will download it into your local machine, hence make sure to have an available internet connection before launching the application. Once complete, the program will automatically open (allow up to 5 minutes for this depending on the operating system). The main page will look as following:
+5. Double click on the 'launcher.exe' file to start the installation. This will automatically check on GitHub the latest available release of the EFSA Catalogue browser and will download it into your local machine, hence make sure to have an available internet connection before launching the application. Once complete, the program will automatically open (allow up to 5 minutes for this depending on the operating system). The main page will look as following:
 
    ![](images/install3.PNG)
 
