@@ -5,11 +5,15 @@ Please note that if you are an internal EFSA user who has received the Windows 1
 
 1. Click on the "Start" button (bottom left corner of the screen), search for "Software Center" and open it, as shown below:
 
-![Start]()
+![Start](images/start.PNG)
 
-2. Now that the Software Centre is open, search for the "Catalog browser" and select it. Now click on the "Install" button located at the bottom right corner of the Software Centre screen.
+2. Now that the Software Centre is open, search for the "Catalog browser" and select it
 
-![Software Center]()
+![Software Center](images/software center.PNG)
+
+3. Now click on the "Install" button located at the bottom right corner of the Software Centre screen
+
+![Install](images/install.PNG)
 
 _Please note that the Software Center will automatically create a shortcut of the Catalogue brower in the Desktop once the installation is complete._
 
