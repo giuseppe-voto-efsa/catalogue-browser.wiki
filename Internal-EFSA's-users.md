@@ -1,9 +1,21 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
 ## For EFSA Users Using Windows 10
-Please note that if you are a user who has received the Windows 10 upgrade then, you can install the Catalogue browser directly from the Software Center.
+Please note that if you are an internal EFSA user who has received the Windows 10 update then the following steps should be followed in order to correctly install the Catalogue browser:
 
-**Work in progress, the page is under development.**
+1. Click on the "Start" button (bottom left corner of the screen), search for "Software Center" and open it, as shown below:
+
+![Start]()
+
+2. Now that the Software Centre is open, search for the "Catalog browser" and select it. Now click on the "Install" button located at the bottom right corner of the Software Centre screen.
+
+![Software Center]()
+
+_Please note that the Software Center will automatically create a shortcut of the Catalogue brower in the Desktop once the installation is complete._
+
+In addition, note that the root folder that contains the files used by the tool are located in the following folder: **C:\Users\your_username\AppData\Local\EFSA_Catalogue_browser_x64**. 
+
+If the AppData folder is not visible then follow the instructions described in this [link](https://support.microsoft.com/en-za/help/4028316/windows-view-hidden-files-and-folders-in-windows-10).
 
 ## For EFSA Users Using Windows 7 (or lower)
 1. Create a local folder to store the EFSA catalogues browser into the _D:\PortableApps_ folder so to avoid issues with the antivirus. For example you can create a _**D:\PortableApps\EFSA**_ folder.
