@@ -17,7 +17,7 @@ Please note that if you are an internal EFSA user who has received the Windows 1
 
 _Please note that the Software Center will automatically create a shortcut of the Catalogue brower in the Desktop once the installation is complete._
 
-In addition, note that the root folder that contains the files used by the tool are located in the following folder: **C:\Users\your_username\AppData\Local\EFSA_Catalogue_browser_x64**. 
+In addition, note that the root folder that contains the files used by the tool are located in the following path: **C:\Users\your_username\AppData\Local\EFSA_Catalogue_browser_x64**. 
 
 If the AppData folder is not visible then follow the instructions described in this [link](https://support.microsoft.com/en-za/help/4028316/windows-view-hidden-files-and-folders-in-windows-10).
 
