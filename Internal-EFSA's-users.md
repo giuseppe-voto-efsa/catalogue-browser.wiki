@@ -9,7 +9,7 @@ Please note that if you are an internal EFSA user who has received the Windows 1
 
 2. Now that the Software Centre is open, search for the "Catalog browser" and select it
 
-![Software Center](images/software center.PNG)
+![Software Center](images/software%20center.PNG)
 
 3. Now click on the "Install" button located at the bottom right corner of the Software Centre screen
 
