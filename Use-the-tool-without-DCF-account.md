@@ -8,6 +8,8 @@ The procedure to import an ‘.ecf’ file is described in section [Import catal
 Currently, the FoodEx2 catalogue is the only catalogue available in .ecf form. This can be downloaded from the following link:
 * [MTX FoodEx 2 v.10.0](https://github.com/openefsa/EFSA-catalogues/releases/download/MTX-10.0/MTX_FULL_10_0.ecf) [07/02/2019]
 
+* [PARAM FULL v.10.25](https://github.com/openefsa/EFSA-catalogues/releases/download/PARAM-10.25/PARAM_FULL_10_25.ecf) [22/05/2019]
+
 
 <p align="right">
    <a href="MainPanel">Next</a>
