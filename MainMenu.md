@@ -84,7 +84,7 @@ In this window it is possible to directly open the catalogue and the hierarchy r
 This command allows you to import an EFSA catalogue into the software when you do not have a DCF account. 
 In particular, you must have an .ecf file on your computer. This is a customised file released exclusively by EFSA and contains a catalogue in a special format, which can be imported into the tool by clicking from the main menu File → Import Catalogue . 
 A browsing window opens allowing you to select the .ecf file you want to import. A notification will be displayed when the process is successfully completed. 
-Currently, the **MTX(FoodEx2 Matrix)** and the **PARAM **catalogues are available in .ecf form and can be downloaded from the [Login w/o DCF Account](https://github.com/openefsa/catalogue-browser/wiki/Use-the-tool-without-DCF-account) section.
+Currently, the **MTX(FoodEx2 Matrix)** and the **PARAM** catalogues are available in .ecf form and can be downloaded from the [Login w/o DCF Account](https://github.com/openefsa/catalogue-browser/wiki/Use-the-tool-without-DCF-account) section.
 
 _Note that before importing a new catalogue it necessary to close the current catalogue._
 
