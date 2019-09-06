@@ -10,12 +10,6 @@
   * [Proxy Configuration](https://github.com/openefsa/catalogue-browser/wiki/ProxyConfiguration)
   * [Login w/ DCF Account](https://github.com/openefsa/catalogue-browser/wiki/DCFLogin)
   * [Login w/o DCF Account](https://github.com/openefsa/catalogue-browser/wiki/Use-the-tool-without-DCF-account)
-
-  * [Main Menu](https://github.com/openefsa/catalogue-browser/wiki/MainMenu)
-  * [Search Panel](https://github.com/openefsa/catalogue-browser/wiki/SearchPanel)
-  * [Tree Term Panel](https://github.com/openefsa/catalogue-browser/wiki/Tree-Term-Panel)
-  * [Term Information Panel](https://github.com/openefsa/catalogue-browser/wiki/Term-Information-Panel)
-* [Describe Window](https://github.com/openefsa/catalogue-browser/wiki/Describe-Window)
 * [Catalogue Updates](https://github.com/openefsa/catalogue-browser/wiki/CheckCatalogueUpdates)
 * [Latest Changes](https://github.com/openefsa/catalogue-browser/wiki/New-features)
 * [FAQ](https://github.com/openefsa/catalogue-browser/wiki/FAQ)
