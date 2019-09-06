@@ -1,7 +1,6 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
-# How to use the tool offline
-If you do not have a DCF or Openapi account, you cannot download catalogue updates from the EFSA's database. For this reason, catalogues can also be imported into the tool using '.ecf' files.
+If you do not have a valid DCF account or you are not provided with an Openapi token then it is not possible to download catalogue updates from the EFSA's database. For this reason, catalogues can also be imported into the tool using '.ecf' files.
 
 The procedure to import an '.ecf' file in offline mode is described in the [official guideline](Official-Guideline).
 
