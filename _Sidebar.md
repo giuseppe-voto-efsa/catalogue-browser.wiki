@@ -9,8 +9,6 @@
 * [First Configuration](https://github.com/openefsa/catalogue-browser/wiki/First-Configuration)
   * [Proxy Configuration](https://github.com/openefsa/catalogue-browser/wiki/ProxyConfiguration)
   * [Online Mode](https://github.com/openefsa/catalogue-browser/wiki/Online-Mode)
-  * [DCF Login](https://github.com/openefsa/catalogue-browser/wiki/DCF-Login)
-  * [OpenAPI Login](https://github.com/openefsa/catalogue-browser/wiki/OpenAPI-Login)
   * [Offline Mode](https://github.com/openefsa/catalogue-browser/wiki/Use-the-tool-without-DCF-account)
 * [Official Guideline](https://github.com/openefsa/catalogue-browser/wiki/Official-Guideline)
 * [Latest Changes](https://github.com/openefsa/catalogue-browser/wiki/Latest-Changes)
