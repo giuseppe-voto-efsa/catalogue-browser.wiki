@@ -8,7 +8,7 @@
   * [Internal EFSA's users](https://github.com/openefsa/catalogue-browser/wiki/Internal-EFSA's-users)
 * [First Configuration](https://github.com/openefsa/catalogue-browser/wiki/First-Configuration)
   * [Proxy Configuration](https://github.com/openefsa/catalogue-browser/wiki/ProxyConfiguration)
-  * [DCF Login](https://github.com/openefsa/catalogue-browser/wiki/DCFLogin)
+  * [DCF Login](https://github.com/openefsa/catalogue-browser/wiki/DCF-Login)
   * [OpenAPI Login](https://github.com/openefsa/catalogue-browser/wiki/OAPILogin)
   * [Offline Mode](https://github.com/openefsa/catalogue-browser/wiki/Use-the-tool-without-DCF-account)
 * [Official Guideline](https://github.com/openefsa/catalogue-browser/wiki/Official-Guideline)
