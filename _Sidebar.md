@@ -11,5 +11,5 @@
   * [Login w/ DCF Account](https://github.com/openefsa/catalogue-browser/wiki/DCFLogin)
   * [Login w/o DCF Account](https://github.com/openefsa/catalogue-browser/wiki/Use-the-tool-without-DCF-account)
 * [Official Guideline](https://github.com/openefsa/catalogue-browser/wiki/Official-Guideline)
-* [Latest Changes](https://github.com/openefsa/catalogue-browser/wiki/New-features)
+* [Latest Changes](https://github.com/openefsa/catalogue-browser/wiki/Latest-Changes)
 * [FAQ](https://github.com/openefsa/catalogue-browser/wiki/FAQ)
