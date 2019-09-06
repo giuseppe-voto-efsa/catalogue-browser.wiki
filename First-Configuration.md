@@ -14,8 +14,8 @@ inform you that the connection is successfully enabled.
 
 ![](images/fi1.png)
 
-In this case you are ready to login in the
-application [Login w/ DCF account](https://github.com/openefsa/catalogue-browser/wiki/DCFLogin) otherwise  please, follow the instruction provided by the section [Proxy Configuration](https://github.com/openefsa/catalogue-browser/wiki/ProxyConfiguration).
+In this case you are ready to [login](https://github.com/openefsa/catalogue-browser/wiki/Online-Mode) in the
+application otherwise, follow the instruction provided in the [Proxy Configuration](https://github.com/openefsa/catalogue-browser/wiki/Proxy-Configuration) section.
 
 
 <p align="right">
