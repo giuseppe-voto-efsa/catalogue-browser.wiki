@@ -12,7 +12,7 @@ Currently, the **MTX (FoodEx2 Matrix)** and the **PARAM** catalogues are availab
 
 
 <p align="right">
-   <a href="MainPanel">Next</a>
+   <a href="Official-Guideline">Next</a>
 </p>
 <p align="right">
    <a href="DCFLogin">Previous</a>
