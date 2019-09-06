@@ -2,11 +2,11 @@
 
 If you are an **internal EFSA's user** follow the steps listed below for installing the Catalogue browser on your computer (only Windows 10 or above):
 
-1. Click on the "Start" button (bottom left corner of the screen), search for "Software Center" and open it, as shown below:
+1. Click on the 'Start' button (bottom left corner of the screen), search for 'Software Center' and open it, as shown below:
 
    ![Start](images/start.PNG)
 
-2. Now that the Software Centre is open, search for the "Catalogue browser" and select it
+2. Now that the Software Centre is open, search for the 'Catalogue browser' and select it
 
    ![Software Center](images/software%20center.PNG)
 
