@@ -5,13 +5,13 @@
 
    ![](images/install1.PNG)
 
-2. Download from the [Requirements](https://github.com/openefsa/catalogue-browser/wiki/Requirements) section the installer by selecting the appropriate version for your operating system. Check [here](https://support.microsoft.com/en-us/help/827218/how-to-determine-whether-a-computer-is-running-a-32-bit-version-or-64) if your computer is running a 32-bit  or 64-bit OS.
+2. Download from the [Requirements](https://github.com/openefsa/catalogue-browser/wiki/Requirements) section the installer.
 
-3. Once the download is completed, extract the content of the zip file into the folder created previously (_**C:\EFSA**_) Please it is recomanded to extract the zip file using tool able to handle this kind of file, such as WinZip, [7-Zip](http://www.7-zip.org/download.html) or WinRAR. The file extraction will create a sub-folder named _**EFSA-catalogues-browser-installer-win-64**_ (or _**EFSA-catalogues-browser-installer-win-32**_ if downloaded the 32bit version).
+3. Extract the content of the downloaded zip file into the folder created previously (_**C:\EFSA**_). After the extraction a subfolder named _EFSA-catalogues-browser-installer-win-64_ (or _EFSA-catalogues-browser-installer-win-32_ if downloaded the 32bit version) is created.
 
-   **_Pay attention to the name of the folder which must not contain spaces that can cause a general malfunction of the system._**
+   _Note that it is possible to rename the subfolder but it must not contain spaces as they may cause general application malfunctions._
 
-4. The extracted folder shall contains the following:
+4. The subfolder folder shall contains the following:
 
    * the _**config**_ folder,
    * the _**jre_version_number**_ (_**jre_version_number_x86**_ if you installed the 32-bit version) folder,
