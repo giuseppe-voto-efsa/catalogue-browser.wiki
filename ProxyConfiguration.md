@@ -33,7 +33,7 @@ Once the configuration is completed, press first _**Test connection**_ to check 
 
 
 <p align="right">
-   <a href="DCF-Login">Next</a>
+   <a href="Online-Mode">Next</a>
 </p>
 <p align="right">
    <a href="First-Configuration">Previous</a>
