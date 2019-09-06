@@ -1,9 +1,8 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
-# Proxy Configuration
 The proxy configuration allows setting a customized proxy address which will be used by the EFSA Catalogues browser to open internet connections. Note that by default the tool does not use any proxy, therefore if a proxy is indeed present in your network, you will receive a connection error, even if your machine is correctly connected to internet. In this case the proxy configuration is needed.
 
-## Manual Configuration
+### Manual Configuration
 The proxy host name and port can be set in the _**EFSA-catalogues-browser-installer-win-64\config\proxyConfig.xml**_ file, which is contained in the directory where the application was installed (_**EFSA-TSE-data-submission-tool-installer-win-32\config\proxyConfig.xml**_ for 32-bit versions).
 This file contains the 3 entries in .xml format:
 * set the _**Proxy.Mode**_ property to MANUAL
@@ -16,20 +15,18 @@ The final configuration should appear as the following:
     <entry key="Proxy.HostName">your.proxy.hostname</entry>
     <entry key="Proxy.Port">yourport</entry>
 
-## Automatic Configuration
-It is also possible to set the _**Proxy.Mode**_ property to AUTO. In this case other settings will be ignored and the tool will try to identify proxy settings automatically.
+### Automatic Configuration
+It is also possible to set the 'Proxy.Mode' entry to **AUTO**. By doing so the tool will automatically identify the proxy settings set in your operating system (this operation is not always accessible due to antivirus restrictions). Please, note that in this case the remaining entries are ignored.
 
-## No proxy 
-If the _**Proxy.Mode**_ property is set to NO_PROXY then the tool will not use any proxy. This is the default setting, but if you reached this page of the help is probably because of some connection issues!!
+### No proxy 
+If the 'Proxy.Mode' property is set to **NO_PROXY** then the tool will not use any proxy. This is the default setting, but if you reached this page of the help is probably because of some connection issues!!
 
-## Changing proxy configuration after the first installation
-The very first time, it is necessary to configure the proxy by modifying the .xml file, in order to launch the tool correctly. However, once the application is launched, it is possible to configure the proxy also in the user interface. In particular, the proxy configuration can be accessed in the main menu by clicking the **_proxy_** button, as shown in the following image:
+### Set proxy from the tool
+The very first time, it is necessary to configure the proxy by modifying the .xml file, in order to launch the tool correctly. However, once the application is launched, it is possible to configure the proxy also in the user interface. In particular, the proxy configuration can be accessed in the main menu by clicking the 'proxy' button, as shown in the following image:
 
 ![](images/proxy.png)
 
-In particular, this reflects the logic explained in the previous sections. For example, it is possible to set the proxy to manual setting in order to manually put the address and port of the proxy.
-
-Once the configuration is completed, press first _**Test connection**_ to check if the application is able to connect or not and then _**Save**_ to save the configuration.
+In particular, this reflects the logic explained in the previous sections. For example, it is possible to set the proxy to manual setting in order to manually put the address and port of the proxy. Once the configuration is completed, press first _**Test connection**_ to check if the application is able to connect or not and then _**Save**_ the configuration.
 
 
 <p align="right">
