@@ -16,5 +16,5 @@ Make sure you have the correct version of the application according to your mach
 
 
 <p align="right">
-   <a href="New-features">Previous</a>
+   <a href="Latest-Changes">Previous</a>
 </p>
