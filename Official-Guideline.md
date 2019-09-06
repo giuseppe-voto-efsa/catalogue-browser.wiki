@@ -1,8 +1,7 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
-Download the offical EFSA Catalogue browser guideline from the following [link](https://zenodo.org/record/1407103#.XXIZCeMzaUk).
-
-For further information on the FoodEx2 classification system  check the youtube EFSA's Channel:
+For further information on the EFSA's Catalogue browser and the FoodEx2 classification system check:
+* [EFSA's Catalogue browser user guide](https://zenodo.org/record/1407103#.XXIZCeMzaUk)
 
 * The FoodEx2 classification system and guidance on its harmonised use [Part 2, 03/10/2018]:
   <p align="center"> 
