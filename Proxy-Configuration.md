@@ -2,11 +2,13 @@
 
 The proxy configuration allows setting a customized proxy address which will be used by the EFSA Catalogues browser to open internet connections. Note that by default the tool does not use any proxy, therefore if a proxy is indeed present in your network, you will receive a connection error, even if your machine is correctly connected to internet. In this case the proxy configuration is needed.
 
-### Automatic Configuration
-It is also possible to set the 'Proxy.Mode' entry to **AUTO**. By doing so the tool will automatically identify the proxy settings set in your operating system (this operation is not always accessible due to antivirus restrictions). Please, note that in this case the remaining entries are ignored.
+The proxy host name and port can be set in the _EFSA-catalogues-browser-installer-win-64\config\proxyConfig.xml_ file, which is contained in the directory where the application was installed (_EFSA-TSE-data-submission-tool-installer-win-32\config\proxyConfig.xml_ for 32-bit versions).
+
+### Auto Configuration
+Set the 'Proxy.Mode' entry to **AUTO** in order to let the tool to auto-identify the proxy settings available in your operating system (this operation is not always accessible due to antivirus restrictions). Please, note that in this case the remaining entries are ignored.
+
 ### Manual Configuration
-The proxy host name and port can be set in the _**EFSA-catalogues-browser-installer-win-64\config\proxyConfig.xml**_ file, which is contained in the directory where the application was installed (_**EFSA-TSE-data-submission-tool-installer-win-32\config\proxyConfig.xml**_ for 32-bit versions).
-This file contains the 3 entries in .xml format:
+If your organisation is provided with a proxy connection then it is required to set the proxy manually:
 * set the _**Proxy.Mode**_ property to MANUAL
 * put inside the _**Proxy.HostName**_ property the host name or the IP address of your proxy
 * put inside the _**Proxy.Port**_ property the port which is listened by your proxy (in most of the cases this is 8080)
