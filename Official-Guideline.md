@@ -3,7 +3,7 @@
 Download the offical EFSA Catalogue browser guideline from the following [link](https://zenodo.org/record/1407103#.XXIZCeMzaUk).
 
 <p align="right">
-   <a href="New-features">Next</a>
+   <a href="Latest-Changes">Next</a>
 </p>
 <p align="right">
    <a href="First-Configuration">Previous</a>
