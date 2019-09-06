@@ -47,5 +47,5 @@ _Note that in some particular windows the user is not able to surf the main one.
    <a href="FAQ">Next</a>
 </p>
 <p align="right">
-   <a href="CheckCatalogueUpdates">Previous</a>
+   <a href="Official-Guideline">Previous</a>
 </p>
