@@ -19,18 +19,18 @@
 
    ![](images/install2.PNG)
 
-5. Double click on the 'CatalogueBrowser.exe' file to start the installation. This will automatically check if there is a new version of the tool available on GitHub (an Internet connection is required at this step). If the version is use is the latest one than the program will automatically open and the main page will look as following: 
+5. Double click on the 'CatalogueBrowser.exe' file to start the installation. This will automatically check if there is a new version of the tool available on GitHub (an Internet connection is required at this step). If the version is use is the latest one than the program will automatically open and the main page will look as shown below: 
 
    ![](images/install3.PNG)
 
    If the main page has been opened withouth receiving any error, then continue the guide with the [first software configuration](https://github.com/openefsa/catalogue-browser/wiki/First-Configuration).
 
 6. If the following error message appears after launching the application then you do not have
-admin rights on your computer. In this case, it is possible to try to install the software in another drive (if available) or refer to the Information Technology (IT) colleagues of your organisation.
+admin rights on your computer. In this case, try to install the software in another drive (if available) or refer to the Information Technology (IT) colleagues of your organisation.
 
    ![](images/install4.png)
 
-_**If the connection problem persists even if you are connected to the Internet then you will need to change the proxy parameters as explained [here](ProxyConfiguration).
+_If the connection problem persists even if you are connected to the Internet then you will need to change the proxy parameters as explained [here](ProxyConfiguration)._
 
 _Note that the application shall always be launched from the _**.exe**_ file in order to allow the system to check for updates._
 
