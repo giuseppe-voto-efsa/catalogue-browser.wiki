@@ -18,7 +18,7 @@ Once registered, go to your 'Profile' page, where you can find the token to use 
 
 
 <p align="right">
-   <a href="Use-the-tool-without-DCF-account">Next</a>
+   <a href="Offline-Mode">Next</a>
 </p>
 <p align="right">
    <a href="ProxyConfiguration">Previous</a>
