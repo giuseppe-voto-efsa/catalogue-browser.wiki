@@ -9,7 +9,7 @@ Make sure to be logged in to DCF (if so, the DCF login button in the main menu s
 Make sure you have valid DCF credentials. If you already have them, check if  the password is expired by logging in to the [DCF website](https://dcf.efsa.europa.eu/dcf-war/dc). If so, change the DCF password and then retry to log in with the EFSA catalogues browser using the new password.
 
 ### Why the application is not able to access an internet connection?
-Probably there is a proxy issue. Check [this](ProxyConfiguration) to fix it.
+Probably there is a proxy issue. Check [this](Proxy-Configuration) to fix it.
 
 ### Why the application does not start?
 Make sure you have the correct version of the application according to your machine architecture. In particular, download the 32 bit version if your PC is 32 bit, otherwise download the 64 bit version.
