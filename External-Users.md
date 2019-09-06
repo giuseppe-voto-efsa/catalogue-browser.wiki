@@ -1,6 +1,7 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
-## Installation process for external EFSA's users
+If you are an **external EFSA's user** follow the steps listed below for installing the Catalogue browser on your computer:
+
 1. Create a local folder in which to store the EFSA catalogues browser (e.g. _**C:\EFSA**_).
 
    ![](images/install1.png)
