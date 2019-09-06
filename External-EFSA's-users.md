@@ -3,7 +3,7 @@
 ## Installation process for external EFSA's users
 1. Create a local folder in which to store the EFSA catalogues browser (e.g. _**C:\EFSA**_).
 
-   ![](images/install1.PNG)
+   ![](images/install1.png)
 
 2. Download from the [Requirements](https://github.com/openefsa/catalogue-browser/wiki/Requirements) section the installer.
 
@@ -17,18 +17,18 @@
    * the _**jre_version_number**_ (_**jre_version_number_x86**_ if you installed the 32-bit version) folder,
    * the file named _**CatalogueBrowser.exe**_.
 
-   ![](images/installer.PNG)
+   ![](images/installer.jpg)
 
 5. Double click on the 'CatalogueBrowser.exe' file to start the installation. This will automatically check if there is a new version of the tool available on GitHub (an Internet connection is required at this step). If the version is use is the latest one than the program will automatically open and the main page will look as shown below: 
 
-   ![](images/fullView.PNG)
+   ![](images/fullView.jpg)
 
    If the main page has been opened withouth receiving any error, then continue the guide with the [first software configuration](https://github.com/openefsa/catalogue-browser/wiki/First-Configuration).
 
 6. If the following error message appears after launching the application then you do not have
 admin rights on your computer. In this case, try to install the software in another drive (if available) or refer to the Information Technology (IT) colleagues of your organisation.
 
-   ![](images/installer_error.png)
+   ![](images/installer_error.jpg)
 
 _If the connection problem persists even if you are connected to the Internet then you will need to change the proxy parameters as explained [here](ProxyConfiguration)._
 
