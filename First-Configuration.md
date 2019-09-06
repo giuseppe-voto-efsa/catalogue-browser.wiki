@@ -19,7 +19,7 @@ application otherwise, follow the instruction provided in the [Proxy Configurati
 
 
 <p align="right">
-   <a href="ProxyConfiguration">Next</a>
+   <a href="Proxy-Configuration">Next</a>
 </p>
 <p align="right">
    <a href="Installation">Previous</a>
