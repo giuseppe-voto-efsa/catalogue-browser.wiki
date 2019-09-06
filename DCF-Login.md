@@ -3,7 +3,7 @@
 # Log in using DCF credentials
 The EFSA catalogue browser communicates directly with the Data Collection Framework (DCF) to work with the last catalogues releases. It is therefore, required to log in to the DCF with valid DCF credentials to download the catalogues.
 
-_If you do not have a DCF account reffer to this section [Openapi Login](#OpenAPI-Login))._ 
+_If you do not have a DCF account reffer to this section [Openapi Login](OpenAPI-Login))._ 
 
 A login can be performed in the tool by clicking the DCF log in button in the main menu:
 
