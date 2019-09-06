@@ -3,7 +3,7 @@
 Download the offical guideline from the following link: 
 
 <p align="right">
-   <a href="Latest-Changes">Next</a>
+   <a href="New-features">Next</a>
 </p>
 <p align="right">
    <a href="First-Configuration">Previous</a>
