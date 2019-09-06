@@ -1,7 +1,6 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
-## For EFSA Users Using Windows 10
-Please note that if you are an internal EFSA user who has received the Windows 10 update then the following steps should be followed in order to correctly install the Catalogue browser:
+If you are an **internal EFSA's user** follow the steps listed below for installing the Catalogue browser on your computer (only Windows 10 or above):
 
 1. Click on the "Start" button (bottom left corner of the screen), search for "Software Center" and open it, as shown below:
 
