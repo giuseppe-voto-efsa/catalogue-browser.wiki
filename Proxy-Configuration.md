@@ -24,7 +24,7 @@ If the 'Proxy.Mode' property is set to **NO_PROXY** then the tool will not use a
 ### Set proxy from the tool
 The very first time, it is necessary to configure the proxy by modifying the .xml file, in order to launch the tool correctly. However, once the application is launched, it is possible to configure the proxy also in the user interface. In particular, the proxy configuration can be accessed in the main menu by clicking the 'proxy' button, as shown in the following image:
 
-![](images/proxy.png)
+![](images/proxy.jpg)
 
 In particular, this reflects the logic explained in the previous sections. For example, it is possible to set the proxy to manual setting in order to manually put the address and port of the proxy. Once the configuration is completed, press first _**Test connection**_ to check if the application is able to connect or not and then _**Save**_ the configuration.
 
