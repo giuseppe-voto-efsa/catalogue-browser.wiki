@@ -7,7 +7,7 @@
   * [External EFSA's users](https://github.com/openefsa/catalogue-browser/wiki/External-EFSA's-users)
   * [Internal EFSA's users](https://github.com/openefsa/catalogue-browser/wiki/Internal-EFSA's-users)
 * [First Configuration](https://github.com/openefsa/catalogue-browser/wiki/First-Configuration)
-  * [Proxy Configuration](https://github.com/openefsa/catalogue-browser/wiki/ProxyConfiguration)
+  * [Proxy Configuration](https://github.com/openefsa/catalogue-browser/wiki/Proxy-Configuration)
   * [Online Mode](https://github.com/openefsa/catalogue-browser/wiki/Online-Mode)
   * [Offline Mode](https://github.com/openefsa/catalogue-browser/wiki/Offline-Mode)
 * [Official Guideline](https://github.com/openefsa/catalogue-browser/wiki/Official-Guideline)
