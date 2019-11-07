@@ -4,13 +4,13 @@
 * [EFSA's Catalogue browser user guide :bulb:](https://efsa.onlinelibrary.wiley.com/doi/epdf/10.2903/sp.efsa.2019.EN-1726)
 
 # Additional useful links
-* [EFSA's Catalogue browser user guide (previous version)](https://zenodo.org/record/1407103#.XXIZCeMzaUk)
-
-* [Interpreting and Checking tool](https://efsa.onlinelibrary.wiley.com/doi/epdf/10.2903/sp.efsa.2019.EN-1727)
+* [Interpreting and Checking tool :bulb:](https://efsa.onlinelibrary.wiley.com/doi/epdf/10.2903/sp.efsa.2019.EN-1727)
 
 * [The FoodEx2 classification system and guidance on its harmonised use [Part 2, 03/10/2018]](https://www.youtube.com/watch?v=xj9donllXgA)
 
 * [The FoodEx2 classification system and guidance on its harmonised use [Part 1, 26/09/2018]](https://www.youtube.com/watch?v=yicnB90Lx9s)
+
+* [EFSA's Catalogue browser user guide (previous version)](https://zenodo.org/record/1407103#.XXIZCeMzaUk)
 
 
 <p align="right">
