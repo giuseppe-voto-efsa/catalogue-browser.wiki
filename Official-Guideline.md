@@ -4,7 +4,7 @@
 * [EFSA's Catalogue browser user guide](https://efsa.onlinelibrary.wiley.com/doi/epdf/10.2903/sp.efsa.2019.EN-1726)
 
 # Additional useful links
-* [EFSA's Catalogue browser v.1.2.5 user guide](https://zenodo.org/record/1407103#.XXIZCeMzaUk)
+* [EFSA's Catalogue browser user guide (previous version)](https://zenodo.org/record/1407103#.XXIZCeMzaUk)
 
 * [Interpreting and Checking tool](https://efsa.onlinelibrary.wiley.com/doi/epdf/10.2903/sp.efsa.2019.EN-1727)
 
