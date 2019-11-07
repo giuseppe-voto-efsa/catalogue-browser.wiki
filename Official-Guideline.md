@@ -1,7 +1,7 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
 # Official EFSA Catalogue browser guideline
-* [EFSA's Catalogue browser user guide](https://efsa.onlinelibrary.wiley.com/doi/epdf/10.2903/sp.efsa.2019.EN-1726) :bulb:
+* [EFSA's Catalogue browser user guide :bulb:](https://efsa.onlinelibrary.wiley.com/doi/epdf/10.2903/sp.efsa.2019.EN-1726)
 
 # Additional useful links
 * [EFSA's Catalogue browser user guide (previous version)](https://zenodo.org/record/1407103#.XXIZCeMzaUk)
