@@ -13,6 +13,8 @@
 * [EFSA's Catalogue browser user guide (previous version)](https://zenodo.org/record/1407103#.XXIZCeMzaUk)
 
 
+_The light bulb (:bulb:) icon identifies the latest updated version of the guide._
+
 <p align="right">
    <a href="Latest-Changes">Next</a>
 </p>
