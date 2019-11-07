@@ -5,7 +5,7 @@ For further information on the EFSA's Catalogue browser and the FoodEx2 classifi
 
 * [EFSA's Catalogue browser v.1.2.5 user guide](https://zenodo.org/record/1407103#.XXIZCeMzaUk)
 
-* [Interpreting and Checking tool (not available yet)]()
+* [Interpreting and Checking tool](https://efsa.onlinelibrary.wiley.com/doi/epdf/10.2903/sp.efsa.2019.EN-1727)
 
 * [The FoodEx2 classification system and guidance on its harmonised use [Part 2, 03/10/2018]](https://www.youtube.com/watch?v=xj9donllXgA)
 
