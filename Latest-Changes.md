@@ -4,6 +4,22 @@
 
 ***
 
+### version 1.2.7
+--- New Features: 
+
+* This version contains mainly bugs fixed
+	
+--- Bugs fixed and other improvements:
+
+* Fixed bug in which was not possible to add facets to specific facet groups
+* Fixed Catalogue title not shown properly in small screens
+* Fixed business rules warnings not shown properly because of the presence of delimiters
+* Changed TEXT widget to LINK one in order to allow the links in the changelog
+* New folder organisation for resources, tests and licenses
+* New source code structure following Maven standard
+
+***
+
 ### version 1.2.6
 --- New Features: 
 
