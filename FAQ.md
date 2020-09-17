@@ -15,8 +15,10 @@ Probably there is a proxy issue. Check [this](Proxy-Configuration) to fix it.
 Make sure you have the correct version of the application according to your machine architecture. In particular, download the 32 bit version if your PC is 32 bit, otherwise download the 64 bit version.
 
 ### It is possible to install the tool on a Mac laptop?
-Currently we support only Windows OS but since the tool is based on java it may be possible to run it under your own responsability.
+Currently we support only Windows OS but since the tool is based on java it may be possible to run it under your own responsibility.
 
+### Some pages of the tool are not visible anymore. What should I do?
+This type of problem usually occurs when using multiple displays. To solve the problem, close the catalogue browser and click on **Tools** - **Fix multiple screens issue**. Please note that this feature is available from version 1.2.8.
 
 <p align="right">
    <a href="Latest-Changes">Previous</a>
