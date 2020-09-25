@@ -2,6 +2,25 @@
 
 # Latest changes and improvements
 
+### version 1.2.8
+--- New Features: 
+
++ Updated BRs data file
++ Different changes to the Business rules
++ Added option for not restoring last selected term
++ Added fix multiple screens issue
++ Added Reinstall ICT option under tools
+
+-------------- Bugs fixed and other improvements:
+
++ Optimisations to the Term properties tab
++ Optimisations to the Options panel
++ Fixed bug causing the BR check twice
++ Fixed pick-list null after update
++ Fixed describe window with Param
++ Fixed BR-engine not turned on (in some cases(
++ Fixed term's attribute null when adding implicit facets in Param
+
 ***
 
 ### version 1.2.7
