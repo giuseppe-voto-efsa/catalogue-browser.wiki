@@ -11,7 +11,7 @@
 + Added fix multiple screens issue
 + Added Reinstall ICT option under tools
 
--------------- Bugs fixed and other improvements:
+--- Bugs fixed and other improvements:
 
 + Optimisations to the Term properties tab
 + Optimisations to the Options panel
