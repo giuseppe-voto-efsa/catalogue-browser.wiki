@@ -5,7 +5,7 @@ If you do not have a valid DCF account or you are not provided with an Openapi t
 The procedure to import an '.ecf' file in offline mode is described in the [official guideline](Official-Guideline).
 
 Currently, the **MTX (FoodEx2 Matrix)** and the **PARAM** catalogues are available in .ecf form and can be downloaded from the following links:
-* [MTX (FoodEx2 Matrix) v.12.0](https://github.com/openefsa/efsa-catalogues/releases/download/12.0/MTX_FULL_12_0.ecf) [7/10/2019]
+* [MTX (FoodEx2 Matrix) v.12.0](https://github.com/openefsa/efsa-catalogues/releases/download/12.0/MTX_FULL_12_0.ecf) [24/03/2021]
 * [MTX (FoodEx2 Matrix) v.10.3](https://github.com/openefsa/EFSA-catalogues/releases/download/MTX-10.3/MTX_FULL_10_3.ecf) [7/10/2019]
 
 * [PARAM FULL v.10.25](https://github.com/openefsa/EFSA-catalogues/releases/download/PARAM-10.25/PARAM_FULL_10_25.ecf) [22/05/2019]
