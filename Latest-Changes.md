@@ -5,14 +5,14 @@
 ### version 1.2.9
 
 + BR10 is no triggered if adding F01 or F02
-+ fixed bug on which terms were not always searchable in current hierarchy
-+ fixed bug that caused the crash while cloning/updating the ICT database (after a catalog update)
-+ fix bug with term name field allowing multiple lines in term property
-+ updated all project's libraries with Maven
-+ fixed bug that caused the user to be recognized as catalogue manager if logged in with openapi
-+ new "force remove" function for cat. managers (allows to remove a catalogue from db even if in reserve mode)
-+ optimised the printing of the term label (dismissed/non reportable)
-+ fixed bug "can edit" for catalogue managers
++ Fixed bug on which terms were not always searchable in current hierarchy
++ Fixed bug that caused the crash while cloning/updating the ICT database (after a catalogue update)
++ Fixed bug with term name field allowing multiple lines in term property
++ Updated all project's libraries with Maven
++ Fixed bug that caused the user to be recognized as catalogue manager if logged in with OpenAPI
++ New "force remove" function for cat. managers (allows to remove a catalogue from db even if in reserve mode)
++ Optimised the printing of the term label (dismissed/non reportable)
++ Fixed bug "can edit" for catalogue managers
 
 ***
 
