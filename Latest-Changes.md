@@ -2,8 +2,21 @@
 
 # Latest changes and improvements
 
+### version 1.2.9
+
++ BR10 is no triggered if adding F01 or F02
++ fixed bug on which terms were not always searchable in current hierarchy
++ fixed bug that caused the crash while cloning/updating the ICT database (after a catalog update)
++ fix bug with term name field allowing multiple lines in term property
++ updated all project's libraries with Maven
++ fixed bug that caused the user to be recognized as catalogue manager if logged in with openapi
++ new "force remove" function for cat. managers (allows to remove a catalogue from db even if in reserve mode)
++ optimised the printing of the term label (dismissed/non reportable)
++ fixed bug "can edit" for catalogue managers
+
+***
+
 ### version 1.2.8
---- New Features: 
 
 + Updated BRs data file
 + Different changes to the Business rules
@@ -24,7 +37,6 @@
 ***
 
 ### version 1.2.7
---- New Features: 
 
 * This version contains mainly bugs fixed
 	
@@ -40,7 +52,6 @@
 ***
 
 ### version 1.2.6
---- New Features: 
 
 * Recompiled using Maven technology
 * New progress bar while downloading ICT
