@@ -14,13 +14,13 @@ at your earliest convenience.
 the v1.2.9 of the tool already
 installed and used,
 can simply follow
-the instructions in the [wiki](External-Users.md).
+the instructions in the [wiki](External-Users).
 
 **Users that have already installed
 the v1.2.9 but have not used the tool**
 could delete the currently installed tool
 and follow again the installation instructions
-from the [wiki](External-Users.md).
+from the [wiki](External-Users).
 
 **Users that have already installed
 and used the v1.2.9 and have used the tool**
