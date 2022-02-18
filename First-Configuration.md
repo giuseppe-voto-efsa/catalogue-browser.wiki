@@ -14,8 +14,8 @@ inform you that the connection is successfully enabled.
 
 ![](images/fi1.png)
 
-In this case you are ready to [login](https://github.com/openefsa/catalogue-browser/wiki/Online-Mode) in the
-application otherwise, follow the instruction provided in the [Proxy Configuration](https://github.com/openefsa/catalogue-browser/wiki/Proxy-Configuration) section.
+In this case you are ready to [login](Online-Mode) in the
+application otherwise, follow the instruction provided in the [Proxy Configuration](Proxy-Configuration) section.
 
 
 <p align="right">
