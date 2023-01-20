@@ -6,7 +6,7 @@ The Catalogue browser is a Java® based application developed with the ECLIPSE®
 
 ![](images/capture2.png)
 
-Due to the new Oracle Technology Network License Agreement for Oracle Java SE, EFSA can no longer distribute the JRE (Java Runtime Environment) with the external installer of the Catalogue browser. Therefore, in order to have your catalogue browser working properly, we kindly ask you to follow the below instructions to download and extract its new version:
+We kindly ask you to follow the below instructions to download and extract Catalogue Browser:
 * If you are a new user that has no previous version of the catalogue browser installed in your computer, please follow these [instructions](External-Users)
 * If you are a user that has already installed the catalogue browser (any version) in your computer, please follow these [instructions](Update-of-CB)
 

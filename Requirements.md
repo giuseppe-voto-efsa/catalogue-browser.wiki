@@ -9,20 +9,11 @@ will be stored here (_C:\\EFSA_)
 Download the appropriate Catalogue Browser zip file
 for your operating system
  (check [**here**](https://support.microsoft.com/en-us/help/827218/how-to-determine-whether-a-computer-is-running-a-32-bit-version-or-64))
-  * [**32-bit Operating system**](/openefsa/external-installer/releases/latest/download/EFSA-catalogues-browser-installer-win-32bit.zip)
-  * [**64-bit Operating system**](/openefsa/external-installer/releases/latest/download/EFSA-catalogues-browser-installer-win-64bit.zip)
-* **Java SE Runtime Environment**:
-Required only for the [External Users](External-Users).\
-Due to the new [Oracle Technology Network License Agreement](https://www.oracle.com/downloads/licenses/javase-license1.html)
-for Oracle Java SE,
-we can no longer distribute the JRE with the external installer.
-The user has to follow these [[instructions|External-Users#java-se-runtime-environment]]
-on how to download and extract it.
+  * [**32-bit Operating system**](/stav2345/external-installer/releases/latest/download/EFSA-catalogues-browser-installer-win-32bit.zip)
+  * [**64-bit Operating system**](/stav2345/external-installer/releases/latest/download/EFSA-catalogues-browser-installer-win-64bit.zip)
 * **File extraction program**:
 Required to extract the content of
-the Catalogue browser software,
-as well as the JRE
-(e.g. 7-zip, WinRAR etc.).
+the Catalogue browser software (e.g. 7-zip, WinRAR etc.).
 [7-zip](https://www.7-zip.org/) is mostly what's used
 in the guide.
 * **Internet connection**:
