@@ -20,13 +20,15 @@ If you are an **external EFSA's user** follow the steps listed below for install
 
 5. If you downloaded the 32-bit version, your main folder should contain two folders (“config” and “jre_x86”), as well as the CatalogueBrowser.exe file. 
     <p align="center">
-      <img src="images/efsa-catalogue-browser-installer-win-32bit-jre.PNG" alt="Image"/>
+      <img src="images/efsa-catalogue-browser-installer-win-32bit-jre.png" alt="Image"/>
     </p>
+    ![](images/efsa-catalogue-browser-installer-win-32bit-jre.png)
     
     If you downloaded the 64-bit version, your main folder should contain two folders (“config” and “jre”), as well as the CatalogueBrowser.exe file.
     <p align="center">
-      <img src="images/efsa-catalogues-browser-installer-win-64bit_folder-contents.PNG" alt="Image"/>
-    </p> 
+      <img src="images/efsa-catalogues-browser-installer-win-64bit_folder-contents.png" alt="Image"/>
+    </p>
+    ![](images/efsa-catalogues-browser-installer-win-64bit_folder-contents.png)
 
 6. Double click on the 'CatalogueBrowser.exe' file to start the installation. This will automatically check if there is a new version of the tool available on GitHub (an Internet connection is required at this step). If the version is use is the latest one than the program will automatically open and the main page will look as shown below:
 
