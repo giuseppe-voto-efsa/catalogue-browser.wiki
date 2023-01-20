@@ -22,7 +22,6 @@ If you are an **external EFSA's user** follow the steps listed below for install
     <p align="center">
       <img src="images/efsa-catalogue-browser-installer-win-32bit-jre.png" alt="Image"/>
     </p>
-    ![](images/efsa-catalogue-browser-installer-win-32bit-jre.png)
     
     If you downloaded the 64-bit version, your main folder should contain two folders (“config” and “jre”), as well as the CatalogueBrowser.exe file.
     <p align="center">
