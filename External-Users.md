@@ -28,7 +28,6 @@ If you are an **external EFSA's user** follow the steps listed below for install
     <p align="center">
       <img src="images/efsa-catalogues-browser-installer-win-64bit_folder-contents.png" alt="Image"/>
     </p>
-    ![](images/efsa-catalogues-browser-installer-win-64bit_folder-contents.png)
 
 6. Double click on the 'CatalogueBrowser.exe' file to start the installation. This will automatically check if there is a new version of the tool available on GitHub (an Internet connection is required at this step). If the version is use is the latest one than the program will automatically open and the main page will look as shown below:
 
