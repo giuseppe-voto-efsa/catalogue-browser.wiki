@@ -109,7 +109,7 @@ Selecting this option will open this wiki page.
 
 ### The auto-installation failed / Manual Update
 
-Open the Catalogue Browser installer location, if you do not know where it is refer to ["Find the Installer Location"](#Find-the-Catalogue Browser-installation-location) section to find it.
+Open the Catalogue Browser installer location, if you do not know where it is refer to ["Find the Installer Location"](#Find-the-Catalogue-Browser-installation-location) section to find it.
 
 It should look like this.
 
@@ -117,7 +117,7 @@ It should look like this.
     <img src="images/Upgrade_Folder_OldInstall.png" alt="Image" style="width: 300px"/>
 </p>
 
-Download the File at [this link](https://github.com/openefsa/tse-reporting-tool/releases/download/2.0.5/EFSA-Catalogue Browser-data-submission-tool-installer-win-64bit.zip) and extract everything into this folder.
+Download the File at [this link](https://github.com/openefsa/external-installer/releases/download/1.14/EFSA-catalogues-browser-installer-win-64bit.zip) and extract everything into this folder.
 
 The result should be this.
 
@@ -214,7 +214,7 @@ Locate the folder with name ".javatools" and delete it
 
 Go to your Catalogue Browser installation folder and delete the contents
 
-Download the file at [this link](https://github.com/openefsa/tse-reporting-tool/releases/download/2.0.5/EFSA-Catalogue Browser-data-submission-tool-installer-win-64bit.zip) and extract it into the folder.
+Download the file at [this link](https://github.com/openefsa/external-installer/releases/download/1.14/EFSA-catalogues-browser-installer-win-64bit.zip) and extract it into the folder.
 
 The expected result is this.
 
