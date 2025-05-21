@@ -60,7 +60,7 @@ If you do not know where the Catalogue Browser tool installer is located press "
 
 The Upgrade Assistant will inform you if it finds the Installer or not.
 
-If this prompt is shown then you have to Manually select the Catalogue Browser.exe file, you can refer to !["Find the Installer Location"](#Find-the-Catalogue Browser-installation-location) section to find it.
+If this prompt is shown then you have to Manually select the Catalogue Browser.exe file, you can refer to ["Find the Installer Location"](#Find-the-Catalogue-Browser-installation-location) section to find it.
 
 <p align="center">
     <img src="images/Upgrade_Assistant_NotFound.png" alt="Image" style="width: 400px"/>
