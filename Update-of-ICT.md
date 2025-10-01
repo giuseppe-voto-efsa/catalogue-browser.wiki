@@ -36,7 +36,7 @@ The page should open like this
     <img src="images/ICT-Update-04.png" alt="Image" style="width: 400px"/>
 </p>
 
-in the orange cell pointed by the green arrow should a text should be inserted to make the tool work correctly.
+in the orange cell pointed by the green arrow a text should be inserted to make the tool work correctly.
 
 ### Internal EFSA Users
 
@@ -49,16 +49,16 @@ If you installed the External version of the Catalogue Browser then you should f
 You can do so by following this steps.
 
 
-  - Right-click and select `Properties`
+  - Locate the Catalogue Browser shortcut on the desktop, Right-click it and select `Properties`
   <p>
-    <img src="images/Catalogue Browser Right-Click-Marked.png" alt="Catalogue Browser Right-Click"/>
+    <img src="images/CB Right-Click-Marked.png" alt="Catalogue Browser Right-Click"/>
   </p>
   
-  - Under `Shortcut` tab,
+  - Under the `Shortcut` tab,
   click the button
   `Open File Location`
   <p>
-    <img src="images/Catalogue Browser Properties-Marked.png" alt="Catalogue Browser Properties"/>
+    <img src="images/CB Properties-Marked.png" alt="Catalogue Browser Properties"/>
   </p>
   
   - This will directly open the folder of your Catalogue Browser installation
@@ -75,6 +75,7 @@ Then right click on the "data" folder and press "copy as path"
 </p>
 
 Then paste the path to the Excel orange cell (remember NOT to include any " symbol in the path)
-> Example: C:\CB\data
+> Example: C:\CB\data </br>
+
 Close all Excel windows and launch ICT again, everything will be working correctly now.
 
