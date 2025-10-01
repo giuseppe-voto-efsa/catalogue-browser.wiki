@@ -7,6 +7,7 @@
     * **NEW!!** - [Update of CB installer](Update-of-CB)
   * [Internal users](Internal-Users)
 * [First Configuration](First-Configuration)
+  * **NEW!!** - [Update ICT Tool](Update-of-ICT)
   * [Proxy Configuration](Proxy-Configuration)
   * [Online Mode](Online-Mode)
   * [Offline Mode](Offline-Mode)
