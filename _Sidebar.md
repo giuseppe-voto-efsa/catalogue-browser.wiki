@@ -2,7 +2,7 @@
 * [Home](Home)
 * [Requirements](Requirements)
 * [General Tips](General-Tips)
-* [View Release Notes](ReleaseNotes)
+* [View Release Notes](Release-Notes)
 * [Installation](Installation)
   * [External users](External-Users)
     * **NEW!!** - [Update of CB installer](Update-of-CB)

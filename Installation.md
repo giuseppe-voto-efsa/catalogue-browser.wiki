@@ -6,5 +6,5 @@ The process of installing the EFSA's Catalogue browser has been further simplifi
 
 
 <p align="right">
-   <a href="ReleaseNotes">Previous</a>
+   <a href="Release-Notes">Previous</a>
 </p>
