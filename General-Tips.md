@@ -10,7 +10,7 @@
 
 
 <p align="right">
-   <a href="Installation">Next</a>
+   <a href="ReleaseNotes">Next</a>
 </p>
 <p align="right">
    <a href="Requirements">Previous</a>
