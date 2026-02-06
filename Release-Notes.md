@@ -4,7 +4,11 @@
 
 In the main window of Catalogue Browser on the top left a "Release Notes" button is present.
 
-By clicking on it a link will be opened in your default web browser of choice, this link is connected a folder containing the release notes of all catalogues inside Catalogue Browser.
+<p align="center">
+    <img src="images/ReleaseNotesButton.png" alt="Image" style="width: 400px"/>
+</p>
+
+By clicking on it a link will be opened in your default web browser of choice, this link is connected to a folder containing the release notes of all catalogues inside Catalogue Browser.
 
 Inside this folder there will be other folders that have the same names as the catalogues (for example: "PARAM"), inside those there will be another set of folders, each one dedicated to a specific version comparison between a catalogue's version and the previous one (for example "PARAM_17.1_vs_17.0").
 
