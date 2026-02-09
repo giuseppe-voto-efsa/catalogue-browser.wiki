@@ -2,6 +2,13 @@
 
 # Latest changes and improvements
 
+### version 1.2.18
++ Added "Release Notes" button in the main interface, more info on this button can be found [here](Release-Notes)
+
+### version 1.2.17
++ Fixed incorrect behavior of the browser when viewing facets in Describe window
++ Fixed incorrect handling of the catalogue information when viewing implicit facets
+
 ### version 1.2.9
 
 + BR10 is no triggered if adding F01 or F02
